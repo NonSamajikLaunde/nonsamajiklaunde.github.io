@@ -1,0 +1,3042 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <!-- Google tag (gtag.js) — Google Analytics 4 (nonsamajik.in) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C10R2WW65Q"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-C10R2WW65Q');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NonSamajikLaunde by Victor — Rational Soch, Healthy Families</title>
+    <meta name="description" content="NonSamajikLaunde (nonsamajik.in), curated by Victor — a warm, rational space for science, Atomic Habits, political awareness, family health, public Q&A, and healthy families.">
+    <meta name="author" content="Victor">
+
+    <!-- Warm, Legible Typography (Inter + Fraunces Serif + Devanagari Support) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Warm & Welcoming Theme Tokens -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+                        serif: ['Fraunces', 'Noto Sans Devanagari', 'serif'],
+                    },
+                    colors: {
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F7F1E5',
+                            200: '#EDE2CE',
+                            300: '#DFCEB2',
+                        },
+                        espresso: {
+                            700: '#5C4D44',
+                            800: '#3D322C',
+                            900: '#241E1B',
+                        },
+                        terracotta: {
+                            50: '#FDF2EE',
+                            100: '#FBE0D7',
+                            500: '#D4623C',
+                            600: '#BC4F2B',
+                            700: '#9A3D1F',
+                        },
+                        sage: {
+                            50: '#F0F6F3',
+                            100: '#DCECE4',
+                            200: '#BDD9CB',
+                            600: '#3E7B67',
+                            700: '#316353',
+                            800: '#254C40',
+                        },
+                        marigold: {
+                            100: '#FEF3D6',
+                            400: '#EAB348',
+                            500: '#D99B26',
+                        }
+                    },
+                    boxShadow: {
+                        'warm': '0 10px 28px -8px rgba(154, 61, 31, 0.16)',
+                        'warm-lg': '0 20px 45px -12px rgba(36, 30, 27, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Tactile Interactions, Warm Gradients & Click Simulation Styles -->
+    <style>
+        body {
+            background-color: #FDFBF7;
+            color: #241E1B;
+            overflow-x: hidden;
+        }
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Subtle warm paper dot pattern */
+        .warm-pattern {
+            background-image: radial-gradient(rgba(212, 98, 60, 0.09) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        /* Ambient warm hero mesh gradient */
+        .hero-mesh {
+            background:
+                radial-gradient(circle at 12% 20%, rgba(234, 179, 72, 0.18), transparent 45%),
+                radial-gradient(circle at 88% 15%, rgba(212, 98, 60, 0.15), transparent 42%),
+                radial-gradient(circle at 75% 85%, rgba(62, 123, 103, 0.13), transparent 45%);
+        }
+        /* Tactile 3D pressable button feel */
+        .btn-tactile {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+        .btn-tactile:hover {
+            transform: translateY(-2px);
+        }
+        .btn-tactile:active,
+        .btn-tactile.sim-pressed {
+            transform: translateY(2px) scale(0.97) !important;
+        }
+        /* Card warm hover lift */
+        .card-lift {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+        }
+        .card-lift:hover {
+            transform: translateY(-4px);
+        }
+        /* Gentle float for hero insight card */
+        .float-gentle {
+            animation: floatGentle 6s ease-in-out infinite;
+        }
+        @keyframes floatGentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        /* Click ripple effect */
+        .click-ripple {
+            position: absolute;
+            border-radius: 9999px;
+            transform: scale(0);
+            animation: rippleExpand 0.6s ease-out forwards;
+            background: rgba(255, 255, 255, 0.45);
+            pointer-events: none;
+        }
+        .click-ripple-warm {
+            background: rgba(212, 98, 60, 0.28);
+        }
+        @keyframes rippleExpand {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+        /* Simulated Virtual Pointer & Click Ring */
+        #sim-cursor {
+            position: fixed;
+            top: -80px;
+            left: -80px;
+            z-index: 9999;
+            pointer-events: none;
+            transition: top 0.72s cubic-bezier(0.22, 1, 0.36, 1), left 0.72s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+        }
+        .sim-ring {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 38px;
+            height: 38px;
+            border-radius: 9999px;
+            border: 3px solid #D4623C;
+            opacity: 0;
+            transform: scale(0.4);
+        }
+        .sim-ring.pulse {
+            animation: simClickPulse 0.55s ease-out forwards;
+        }
+        @keyframes simClickPulse {
+            0% { opacity: 0.95; transform: scale(0.4); }
+            100% { opacity: 0; transform: scale(2.1); }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta-100 selection:text-terracotta-700">
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-xs sm:max-w-sm pointer-events-none"></div>
+
+    <!-- ==================== VIRTUAL CLICK SIMULATION CURSOR & STATUS BAR ==================== -->
+    <div id="sim-cursor" class="hidden opacity-0" aria-hidden="true">
+        <div id="sim-click-ring" class="sim-ring"></div>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 drop-shadow-lg" viewBox="0 0 24 24" fill="#D4623C" stroke="#FFFFFF" stroke-width="1.8">
+            <path d="M5 3l14 8-6.5 1.8L10 19.5 5 3z"/>
+        </svg>
+    </div>
+
+    <div id="sim-banner" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-espresso-900/95 backdrop-blur-md text-cream-50 px-4 sm:px-5 py-2.5 rounded-full shadow-warm-lg border border-marigold-400/40 flex items-center gap-3 max-w-[92vw]">
+        <span class="w-2.5 h-2.5 rounded-full bg-marigold-400 animate-ping shrink-0"></span>
+        <span id="sim-banner-text" class="text-xs sm:text-sm font-semibold truncate"></span>
+        <button onclick="stopClickSimulation()" class="px-3 py-1 rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs font-bold shrink-0 cursor-pointer">
+            Stop
+        </button>
+    </div>
+
+    <!-- ==================== STICKY NAVIGATION HEADER ==================== -->
+    <header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-cream-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <!-- Brand Identity -->
+            <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-terracotta-500 to-marigold-500 flex items-center justify-center text-white shadow-warm group-hover:scale-105 transition-transform">
+                    <span class="text-lg">☕</span>
+                </div>
+                <div class="leading-tight">
+                    <div class="font-serif font-extrabold text-base sm:text-lg text-espresso-900 tracking-tight">NonSamajikLaunde</div>
+                    <div class="text-[11px] font-semibold text-sage-700 hidden sm:block" data-i18n="brand_tagline">Curated by Victor • Rational Soch</div>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-espresso-700">
+                <a href="#curiosity-questions" class="hover:text-terracotta-600 transition-colors" data-i18n="nav_questions">18 Sawaal</a>
+                <a href="#why-name" class="hover:text-terracotta-600 transition-colors" data-i18n="nav_story">Kahaani</a>
+                <a href="#pillars" class="hover:text-terracotta-600 transition-colors" data-i18n="nav_pillars">4 Pillars</a>
+                <a href="#daily-feed" class="hover:text-terracotta-600 transition-colors" data-i18n="nav_daily">Daily Thoughts</a>
+                <a href="#qa-baithak" class="hover:text-terracotta-600 transition-colors text-terracotta-600 font-bold" data-i18n="nav_qa">💬 Q&A Chat</a>
+                <a href="#lab" class="hover:text-terracotta-600 transition-colors" data-i18n="nav_lab">Lab</a>
+                <a href="#community" class="hover:text-terracotta-600 transition-colors" data-i18n="nav_community">Baithak</a>
+            </nav>
+
+            <!-- Right Controls: Trilingual Switcher + Mobile Menu Toggle -->
+            <div class="flex items-center gap-2">
+                <div class="inline-flex items-center bg-cream-100 p-1 rounded-xl border border-cream-200" role="group" aria-label="Language Switcher">
+                    <button id="lang-btn-hinglish" onclick="setLanguage('hinglish', true)" class="btn-tactile px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer">
+                        Hinglish
+                    </button>
+                    <button id="lang-btn-hi" onclick="setLanguage('hi', true)" class="btn-tactile px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer">
+                        हिंदी
+                    </button>
+                    <button id="lang-btn-en" onclick="setLanguage('en', true)" class="btn-tactile px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer">
+                        EN
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden w-10 h-10 rounded-xl bg-cream-100 border border-cream-200 flex items-center justify-center text-espresso-900 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-b border-cream-200 px-4 pb-4 pt-2 space-y-1">
+            <a href="#curiosity-questions" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-espresso-800 hover:bg-cream-100" data-i18n="nav_questions">18 Sawaal</a>
+            <a href="#why-name" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-espresso-800 hover:bg-cream-100" data-i18n="nav_story">Kahaani</a>
+            <a href="#pillars" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-espresso-800 hover:bg-cream-100" data-i18n="nav_pillars">4 Pillars</a>
+            <a href="#daily-feed" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-espresso-800 hover:bg-cream-100" data-i18n="nav_daily">Daily Thoughts</a>
+            <a href="#qa-baithak" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-bold text-terracotta-700 bg-terracotta-50/70 hover:bg-terracotta-100/70" data-i18n="nav_qa">💬 Q&A Chat</a>
+            <a href="#lab" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-espresso-800 hover:bg-cream-100" data-i18n="nav_lab">Lab</a>
+            <a href="#community" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-espresso-800 hover:bg-cream-100" data-i18n="nav_community">Baithak</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="top" class="relative overflow-hidden warm-pattern hero-mesh pt-10 pb-14 sm:pt-16 sm:pb-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Hero Left Copy -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-terracotta-100 shadow-sm text-xs sm:text-sm font-bold text-terracotta-700">
+                    <span class="w-2 h-2 rounded-full bg-sage-600 animate-pulse"></span>
+                    <span data-i18n="hero_badge">Victor ki Rational Baithak mein swagat hai</span>
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-espresso-900 leading-[1.12] tracking-tight" data-i18n-html="hero_title">
+                    Andhi bheed se alag, <span class="text-terracotta-600">saaf aur rational</span> soch ki ek dostana jagah.
+                </h1>
+
+                <p class="text-base sm:text-lg text-espresso-700 leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="hero_subtitle">
+                    Bina kisi gyaan-baazi ya judgment ke — science, Atomic Habits, political awareness, family health, aur paise ke sahi mental models saath mein seekhein, aur apni aane wali generation ko bhi rational banayein.
+                </p>
+
+                <!-- Tactile CTA Buttons -->
+                <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+                    <a href="#curiosity-questions" class="btn-tactile w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 hover:from-terracotta-600 hover:to-terracotta-700 text-white font-bold text-sm sm:text-base shadow-warm border-b-4 border-terracotta-700 flex items-center justify-center gap-2">
+                        <span data-i18n="hero_cta_primary">18 Sawaal & Jawab Dekhein</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                    <a href="#qa-baithak" class="btn-tactile w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-sage-700 hover:bg-sage-800 text-white border-b-4 border-sage-800 font-bold text-sm sm:text-base shadow-warm flex items-center justify-center gap-2">
+                        <span>💬</span>
+                        <span data-i18n="hero_cta_qa">Victor Se Sawaal Poochhein</span>
+                    </a>
+                    <button id="sim-trigger-btn" onclick="runClickSimulation()" class="btn-tactile w-full sm:w-auto px-5 py-3.5 rounded-2xl bg-white/95 hover:bg-cream-100 text-espresso-900 border border-cream-300 border-b-4 font-bold text-sm sm:text-base shadow-sm flex items-center justify-center gap-2 cursor-pointer">
+                        <span class="w-5 h-5 rounded-full bg-marigold-400 text-espresso-900 flex items-center justify-center text-[10px] pl-0.5">▶</span>
+                        <span data-i18n="hero_cta_sim">Click Demo</span>
+                    </button>
+                </div>
+
+                <!-- Warm Trust Indicators -->
+                <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-espresso-700">
+                    <span class="flex items-center gap-1.5"><span>🌱</span> <span data-i18n="trust_1">No Preaching, Sirf Clarity</span></span>
+                    <span class="flex items-center gap-1.5"><span>🔬</span> <span data-i18n="trust_2">Science & Evidence First</span></span>
+                    <span class="flex items-center gap-1.5"><span>🏡</span> <span data-i18n="trust_3">Ghar & Future Kids Ke Liye</span></span>
+                </div>
+            </div>
+
+            <!-- Hero Right Interactive Card: "Aaj Ka Mental Model" -->
+            <div class="lg:col-span-5">
+                <div class="relative float-gentle">
+                    <div class="absolute -inset-1.5 bg-gradient-to-tr from-terracotta-500/25 via-marigold-400/25 to-sage-600/25 rounded-[2rem] blur-md pointer-events-none"></div>
+                    <div class="relative bg-white/95 backdrop-blur-sm rounded-3xl p-6 sm:p-7 border border-cream-200 shadow-warm-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-marigold-100 text-espresso-900 text-xs font-bold" data-i18n="daily_card_tag">☕ Chai Par Ek Mental Model</span>
+                            <button id="daily-next-btn" onclick="nextDailyInsight()" class="btn-tactile text-xs font-bold text-terracotta-600 hover:text-terracotta-700 flex items-center gap-1 px-3 py-1.5 rounded-xl bg-terracotta-50/80 hover:bg-terracotta-100/70 transition-colors cursor-pointer">
+                                <span data-i18n="daily_card_next">Agla Idea</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div id="daily-insight-box" class="space-y-3 min-h-[155px] flex flex-col justify-between">
+                            <!-- Dynamically populated by JS -->
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t border-cream-200 flex items-center justify-between text-xs text-espresso-700">
+                            <span id="daily-insight-counter" class="font-semibold">1 / 5</span>
+                            <span class="italic" data-i18n="daily_card_footer">Har din thoda zyada clear ✨</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STARTING SECTION: "KYA AAP BHI ISKO JAANNA CHAHTE HAIN?" (18 QUESTIONS) ==================== -->
+    <section id="curiosity-questions" class="py-14 sm:py-20 bg-white border-t border-cream-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-8">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-terracotta-50 text-terracotta-700 border border-terracotta-100 font-bold text-xs tracking-wide uppercase">
+                    <span>🤔</span> <span data-i18n="curiosity_kicker">Is Page Par Kya Milega?</span>
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-espresso-900 leading-tight" data-i18n="curiosity_title">
+                    Kya aap bhi isko jaanna chahte hain?
+                </h2>
+                <p class="text-sm sm:text-base text-espresso-700" data-i18n="curiosity_subtitle">
+                    Neeche diye gaye 18 asli zindagi ke sawaalon ke practical jawab aapko isi page par milenge — kisi bhi sawaal par tap karein aur turant jawab padhein!
+                </p>
+            </div>
+
+            <!-- Category Filter Pills for the 18 Questions -->
+            <div id="curiosity-filters" class="flex flex-wrap items-center justify-center gap-2 mb-8">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- 18 Clickable Questions Grid -->
+            <div id="curiosity-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- Quick CTA below 18 questions -->
+            <div class="mt-8 text-center">
+                <a href="#qa-baithak" class="btn-tactile inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-cream-100 hover:bg-terracotta-50 text-espresso-900 border border-cream-300 font-bold text-xs sm:text-sm">
+                    <span>💬</span>
+                    <span data-i18n="curiosity_ask_more">Kya aapka koi aur sawaal hai? Seedha Victor se Q&A Chat mein poochhein →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STORY SECTION + FOUNDER VICTOR CARD ==================== -->
+    <section id="why-name" class="py-14 sm:py-20 bg-cream-50 border-y border-cream-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="bg-gradient-to-br from-white via-terracotta-50/40 to-sage-50/50 rounded-3xl p-6 sm:p-10 border border-cream-200 shadow-sm">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <div class="md:col-span-5 space-y-4">
+                        <span class="inline-block px-3 py-1 rounded-full bg-white text-terracotta-700 font-bold text-xs border border-terracotta-100" data-i18n="story_kicker">Naam Ki Kahaani</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-espresso-900 leading-snug" data-i18n="story_title">Hum "NonSamajikLaunde" kyun hain?</h2>
+
+                        <!-- Founder / Owner Card: Victor -->
+                        <div class="bg-white/95 rounded-2xl p-4 border border-cream-200 shadow-sm flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-espresso-900 to-terracotta-600 text-cream-50 font-serif font-extrabold text-xl flex items-center justify-center shadow-warm shrink-0">
+                                V
+                            </div>
+                            <div class="min-w-0">
+                                <div class="flex items-center gap-2 flex-wrap">
+                                    <span class="font-serif font-bold text-base text-espresso-900">Victor</span>
+                                    <span class="px-2 py-0.5 rounded-full bg-sage-100 text-sage-800 text-[10px] font-extrabold uppercase tracking-wide" data-i18n="founder_badge">Founder & Owner</span>
+                                </div>
+                                <p class="text-xs text-espresso-700 mt-0.5 leading-snug" data-i18n="founder_bio">Rational thinking, healthy habits aur aware families ke liye ek chhoti si shuruat.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 pt-1">
+                            <div class="w-10 h-10 rounded-2xl bg-sage-100 flex items-center justify-center text-lg shrink-0">🤝</div>
+                            <p class="text-xs sm:text-sm font-semibold text-sage-800" data-i18n="story_note">Naam thoda quirky hai, par dil aur soch sabke liye khuli hai — boys, girls, parents, sabka welcome hai!</p>
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-7 space-y-4 text-sm sm:text-base text-espresso-700 leading-relaxed">
+                        <p data-i18n="story_p1">Jab aap bina soche-samjhe chalne wali purani baaton par sawal karte hain — ya status game, addiction, aur WhatsApp forwards ke bajaay science aur logic chunte hain — toh samaj aksar kehta hai: "Yeh thode alag / non-samajik hain!"</p>
+                        <p data-i18n="story_p2">Humne usi tag ko pyaar se apna bana liya. Yeh shuruat un lambi dosti-wali baatchit se hui jahan mental models badalne par logon ki baaton mein maturity aur zindagi mein sukoon aaya. Ab hum milkar ek aisi community bana rahe hain jo khud ko, apne parivaar ko, aur future kids ko bachpan se rational banaye.</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                            <div class="bg-white/90 rounded-2xl p-3.5 border border-cream-200">
+                                <div class="text-lg mb-1">🧠</div>
+                                <div class="text-xs font-bold text-espresso-900" data-i18n="vibe_1">Sawal Poochna Allowed Hai</div>
+                            </div>
+                            <div class="bg-white/90 rounded-2xl p-3.5 border border-cream-200">
+                                <div class="text-lg mb-1">🫶</div>
+                                <div class="text-xs font-bold text-espresso-900" data-i18n="vibe_2">Har Faith & Perspective Ki Izzat</div>
+                            </div>
+                            <div class="bg-white/90 rounded-2xl p-3.5 border border-cream-200">
+                                <div class="text-lg mb-1">👨‍👩‍👧‍👦</div>
+                                <div class="text-xs font-bold text-espresso-900" data-i18n="vibe_3">Ghar Se Shuru Hota Hai Badlaav</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4 PILLARS KNOWLEDGE HUB ==================== -->
+    <section id="pillars" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-sage-100 text-sage-800 font-bold text-xs tracking-wide uppercase" data-i18n="pillars_kicker">Knowledge Library</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900" data-i18n="pillars_title">Humare 4 Mazboot Pillars</h2>
+            <p class="text-espresso-700 text-sm sm:text-base" data-i18n="pillars_subtitle">Kisi bhi pillar par click karein aur har topic ka chhota, practical mini-guide padhein.</p>
+        </div>
+
+        <!-- Pillar Tabs -->
+        <div id="pillar-tabs" class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-8">
+            <!-- Dynamically rendered by JS -->
+        </div>
+
+        <!-- Active Pillar Banner -->
+        <div id="active-pillar-banner" class="mb-7 rounded-3xl bg-white border border-cream-200 p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <!-- Dynamically rendered by JS -->
+        </div>
+
+        <!-- Topic Cards Grid -->
+        <div id="topics-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <!-- Dynamically rendered by JS -->
+        </div>
+    </section>
+
+    <!-- ==================== DAILY THOUGHTS (LIVE GOOGLE SHEETS BACKEND) ==================== -->
+    <section id="daily-feed" class="py-16 sm:py-24 bg-gradient-to-b from-cream-50 via-terracotta-50/40 to-cream-100/60 border-t border-cream-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div class="space-y-2.5 max-w-2xl">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-marigold-100 text-espresso-900 font-bold text-xs tracking-wide uppercase">
+                            <span>✍️</span> <span data-i18n="feed_kicker">Victor's Daily Notes</span>
+                        </span>
+                        <span id="sheet-sync-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-cream-200 text-espresso-700 font-bold text-[11px]">
+                            <span class="w-2 h-2 rounded-full bg-marigold-400 animate-pulse"></span>
+                            <span data-i18n="sheet_loading">Syncing latest notes...</span>
+                        </span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900" data-i18n="feed_title">Daily Thoughts & Chai Notes</h2>
+                    <p class="text-espresso-700 text-sm sm:text-base" data-i18n="feed_subtitle">Victor ke roz ke observations, book insights, aur family reflections — seedha live updated.</p>
+                </div>
+
+                <!-- Read-Only Public Refresh Control -->
+                <button id="refresh-thoughts-btn" onclick="fetchGoogleSheetThoughts(true)" class="btn-tactile self-start md:self-auto px-5 py-3 rounded-2xl bg-white hover:bg-cream-100 text-espresso-900 border border-cream-300 border-b-4 font-bold text-sm shadow-sm flex items-center gap-2 cursor-pointer">
+                    <span id="refresh-thoughts-icon">🔄</span>
+                    <span data-i18n="feed_refresh_btn">Latest Thoughts Refresh Karein</span>
+                </button>
+            </div>
+
+            <!-- Daily Thoughts Feed Grid -->
+            <div id="daily-thoughts-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dynamically rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LIVE PUBLIC Q&A CHAT ("VICTOR SE POOCHHEIN") ==================== -->
+    <section id="qa-baithak" class="py-16 sm:py-24 bg-white border-t border-cream-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-10">
+                <div class="space-y-2.5 max-w-2xl">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-terracotta-50 text-terracotta-700 border border-terracotta-100 font-bold text-xs tracking-wide uppercase">
+                            <span>💬</span> <span data-i18n="qa_kicker">Open Q&A Chat</span>
+                        </span>
+                        <span id="qa-sync-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream-50 border border-cream-200 text-espresso-700 font-bold text-[11px]">
+                            <span class="w-2 h-2 rounded-full bg-marigold-400 animate-pulse"></span>
+                            <span data-i18n="qa_loading">Loading Q&A chat...</span>
+                        </span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900" data-i18n="qa_title">Victor Se Poochhein — Public Q&A Baithak</h2>
+                    <p class="text-sm sm:text-base text-espresso-700" data-i18n="qa_subtitle">Mann mein koi bhi rational, habit, career ya family sawaal ho toh neeche poochhein (chaahe Anonymous hokar). Victor ka jawab aate hi poori baat-cheet yahan sabko dikhegi!</p>
+                </div>
+
+                <button id="refresh-qa-btn" onclick="fetchQaConversations(true)" class="btn-tactile self-start md:self-auto px-5 py-3 rounded-2xl bg-cream-50 hover:bg-cream-100 text-espresso-900 border border-cream-300 border-b-4 font-bold text-sm shadow-sm flex items-center gap-2 cursor-pointer">
+                    <span id="refresh-qa-icon">🔄</span>
+                    <span data-i18n="qa_refresh_btn">Naye Jawab Refresh Karein</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Column: Ask Victor Question Form (Connected to Live Google Form -> Gmail Alert + Sheet) -->
+                <div class="lg:col-span-5 lg:sticky lg:top-24">
+                    <div class="bg-gradient-to-br from-cream-50 via-terracotta-50/40 to-white rounded-3xl p-6 sm:p-7 border border-cream-200 shadow-warm">
+                        <div class="flex items-center gap-3 mb-5">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-terracotta-500 to-marigold-500 text-white flex items-center justify-center text-xl shadow-sm shrink-0">
+                                📩
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-espresso-900" data-i18n="qa_form_title">Apna Sawaal Poochhein</h3>
+                                <p class="text-xs text-espresso-700" data-i18n="qa_form_sub">Seedha Victor ko mail par pahunch jayega</p>
+                            </div>
+                        </div>
+
+                        <form id="qa-ask-form" onsubmit="submitQaQuestion(event)" class="space-y-4">
+                            <div>
+                                <label for="qa-name-input" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="qa_name_label">Aapka Naam (Optional)</label>
+                                <input id="qa-name-input" type="text" maxlength="60"
+                                    class="w-full rounded-xl border border-cream-300 bg-white px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40"
+                                    data-i18n-placeholder="qa_name_ph">
+                            </div>
+
+                            <div>
+                                <label for="qa-question-input" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="qa_question_label">Aapka Sawaal *</label>
+                                <textarea id="qa-question-input" rows="4" required maxlength="1000"
+                                    class="w-full rounded-xl border border-cream-300 bg-white px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40 resize-y"
+                                    data-i18n-placeholder="qa_question_ph"></textarea>
+                            </div>
+
+                            <button id="qa-submit-btn" type="submit"
+                                class="btn-tactile w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 hover:from-terracotta-600 hover:to-terracotta-700 text-white border-b-4 border-terracotta-700 font-bold text-sm shadow-warm flex items-center justify-center gap-2 cursor-pointer">
+                                <span>📩</span>
+                                <span data-i18n="qa_submit_btn">Sawaal Bhejein</span>
+                            </button>
+
+                            <p class="text-[11px] text-espresso-700 leading-relaxed flex items-start gap-1.5">
+                                <span class="shrink-0">🛡️</span>
+                                <span data-i18n="qa_privacy_note">Spam se bachne ke liye aapka sawaal Victor ke jawab dene ke baad hi public chat mein dikhega.</span>
+                            </p>
+                        </form>
+
+                        <!-- Confirmation Notice After Sending -->
+                        <div id="qa-sent-box" class="hidden mt-4 rounded-2xl bg-sage-50 border border-sage-200 p-4 space-y-1.5 fade-in">
+                            <div class="text-xs font-extrabold text-sage-800 flex items-center gap-1.5">
+                                <span>✅</span> <span data-i18n="qa_sent_title">Sawaal Victor Tak Pahunch Gaya!</span>
+                            </div>
+                            <p class="text-xs text-espresso-700 leading-relaxed" data-i18n="qa_sent_desc">Victor ko Gmail par alert chala gaya hai. Jaise hi woh jawab likhenge, poori baat-cheet right side ki public chat mein sabko dikhne lagegi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Public Q&A Conversation Chat Stream -->
+                <div class="lg:col-span-7 space-y-5">
+                    <!-- User's own recently sent pending questions (local preview only) -->
+                    <div id="qa-pending-preview" class="hidden space-y-3"></div>
+
+                    <!-- Public Answered Conversations Feed -->
+                    <div id="qa-chat-stream" class="space-y-5">
+                        <!-- Dynamically rendered by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE REFLECTION LAB ==================== -->
+    <section id="lab" class="py-16 sm:py-24 bg-cream-50 border-t border-cream-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-terracotta-50 text-terracotta-700 font-bold text-xs tracking-wide uppercase" data-i18n="lab_kicker">Interactive Lab</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900" data-i18n="lab_title">Khud Ko Check Karein — Bina Pressure Ke</h2>
+                <p class="text-espresso-700 text-sm sm:text-base" data-i18n="lab_subtitle">2 chhote interactive tools jo aapko apni habits, thinking, aur burning question par clarity denge.</p>
+            </div>
+
+            <!-- Lab Tool Switcher -->
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button id="lab-tab-compass" onclick="switchLabTab('compass')" class="btn-tactile px-5 py-3 rounded-2xl font-bold text-sm border transition-all cursor-pointer" data-i18n="lab_tab_1">🧭 Rationality & Habit Check</button>
+                <button id="lab-tab-bq" onclick="switchLabTab('bq')" class="btn-tactile px-5 py-3 rounded-2xl font-bold text-sm border transition-all cursor-pointer" data-i18n="lab_tab_2">🔥 Burning Question Card</button>
+            </div>
+
+            <!-- Tool 1: Rationality & Habit Check Quiz -->
+            <div id="lab-panel-compass" class="bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm space-y-6">
+                <div id="quiz-questions" class="space-y-5">
+                    <!-- Dynamically rendered by JS -->
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                    <button onclick="evaluateQuiz()" class="btn-tactile w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white border-b-4 border-terracotta-700 font-bold text-sm shadow-warm cursor-pointer" data-i18n="quiz_btn">Mera Compass Result Dekhein</button>
+                    <button onclick="resetQuiz()" class="btn-tactile text-xs font-bold text-espresso-700 hover:text-terracotta-600 underline cursor-pointer" data-i18n="quiz_reset">Reset Quiz</button>
+                </div>
+
+                <div id="quiz-result" class="hidden rounded-2xl p-5 sm:p-6 bg-cream-50 border-2 border-sage-200 shadow-sm fade-in"></div>
+            </div>
+
+            <!-- Tool 2: Burning Question Clarity Card Builder -->
+            <div id="lab-panel-bq" class="hidden bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div>
+                            <label class="block text-xs font-bold text-espresso-800 mb-2" data-i18n="bq_step1">1. Aapka Focus Area Chunein</label>
+                            <div id="bq-areas" class="flex flex-wrap gap-2"></div>
+                        </div>
+
+                        <div>
+                            <label for="bq-input-q" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="bq_step2">2. Aapka Sabse Bada Burning Question Kya Hai?</label>
+                            <textarea id="bq-input-q" rows="2" class="w-full rounded-xl border border-cream-300 bg-cream-50 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40" data-i18n-placeholder="bq_step2_ph"></textarea>
+                        </div>
+
+                        <div>
+                            <label for="bq-input-step" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="bq_step3">3. Aaj Ka 2-Minute Action Step (Atomic Habit)</label>
+                            <input id="bq-input-step" type="text" class="w-full rounded-xl border border-cream-300 bg-cream-50 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40" data-i18n-placeholder="bq_step3_ph">
+                        </div>
+
+                        <button onclick="generateClarityCard()" class="btn-tactile w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-sage-700 hover:bg-sage-800 text-white border-b-4 border-sage-800 font-bold text-sm shadow-warm cursor-pointer" data-i18n="bq_btn">Clarity Card Banayein ✨</button>
+                    </div>
+
+                    <!-- Generated Shareable Clarity Card -->
+                    <div class="lg:col-span-5">
+                        <div id="clarity-card-output" class="bg-gradient-to-br from-espresso-900 to-espresso-800 text-cream-50 rounded-3xl p-6 shadow-warm-lg space-y-4 border border-marigold-400/30">
+                            <!-- Dynamically populated -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMMUNITY BAITHAK JOIN SECTION ==================== -->
+    <section id="community" class="py-16 sm:py-24 warm-pattern border-t border-cream-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 border border-cream-200 shadow-warm-lg">
+                <div class="text-center max-w-xl mx-auto space-y-2.5 mb-8">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-marigold-100 text-espresso-900 font-bold text-xs uppercase tracking-wide" data-i18n="comm_kicker">Community Baithak</span>
+                    <h2 class="font-serif text-3xl font-bold text-espresso-900" data-i18n="comm_title">Aaiye, Saath Milkar Seekhte Hain</h2>
+                    <p class="text-sm sm:text-base text-espresso-700" data-i18n="comm_subtitle">Chaahe aapko rational habits banani hon, ghar par healthy discussions shuru karne hon, ya future kids ke liye better environment banana ho — yahan sab dost hain.</p>
+                </div>
+
+                <form id="community-form" onsubmit="submitCommunityForm(event)" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="comm-name" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="comm_name">Aapka Naam</label>
+                            <input id="comm-name" type="text" required class="w-full rounded-xl border border-cream-300 bg-cream-50 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40" data-i18n-placeholder="comm_name_ph">
+                        </div>
+                        <div>
+                            <label for="comm-contact" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="comm_contact">Email ya Telegram/WhatsApp</label>
+                            <input id="comm-contact" type="text" required class="w-full rounded-xl border border-cream-300 bg-cream-50 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40" data-i18n-placeholder="comm_contact_ph">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-espresso-800 mb-2" data-i18n="comm_interest">Kin Topics Mein Interest Hai?</label>
+                        <div id="form-interests" class="flex flex-wrap gap-2"></div>
+                    </div>
+
+                    <div>
+                        <label for="comm-note" class="block text-xs font-bold text-espresso-800 mb-1.5" data-i18n="comm_note">Koi Sawaal ya Message? (Optional)</label>
+                        <textarea id="comm-note" rows="2" class="w-full rounded-xl border border-cream-300 bg-cream-50 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500/40" data-i18n-placeholder="comm_note_ph"></textarea>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                        <p class="text-xs text-espresso-700" data-i18n="comm_promise">🔒 Zero spam. Sirf thoughtful discussions aur weekly insights.</p>
+                        <button type="submit" class="btn-tactile px-8 py-3.5 rounded-2xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 hover:from-terracotta-600 hover:to-terracotta-700 text-white border-b-4 border-terracotta-700 font-bold text-sm shadow-warm cursor-pointer" data-i18n="comm_btn">Baithak Join Karein ☕</button>
+                    </div>
+                </form>
+
+                <!-- Friendly Confirmation Card -->
+                <div id="comm-success" class="hidden text-center py-6 space-y-3 fade-in">
+                    <div class="w-16 h-16 mx-auto rounded-3xl bg-sage-100 flex items-center justify-center text-3xl">🎉</div>
+                    <h3 class="font-serif text-2xl font-bold text-espresso-900" data-i18n="comm_done_title">Baithak Mein Swagat Hai!</h3>
+                    <p id="comm-done-desc" class="text-sm text-espresso-700 max-w-md mx-auto"></p>
+                    <button onclick="resetCommunityForm()" class="btn-tactile mt-2 px-5 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-espresso-900 text-xs font-bold cursor-pointer" data-i18n="comm_done_again">Ek Aur Response Bhejein</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WARM FOOTER WITH OWNER ATTRIBUTION ==================== -->
+    <footer class="bg-espresso-900 text-cream-100 py-10 border-t border-espresso-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div class="space-y-1.5">
+                <div class="font-serif text-xl font-bold text-white flex items-center justify-center md:justify-start gap-2">
+                    <span>☕</span> NonSamajikLaunde
+                    <span class="text-xs font-sans font-semibold px-2.5 py-0.5 rounded-full bg-espresso-800 text-marigold-400 border border-marigold-400/20">nonsamajik.in</span>
+                </div>
+                <p class="text-xs text-cream-300" data-i18n="footer_quote">Rational Soch • Healthy Families • Curious Future Generation</p>
+                <p class="text-xs text-cream-200/90 font-medium pt-0.5" data-i18n="footer_owner">© 2026 Founded & Curated by Victor • NonSamajikLaunde</p>
+            </div>
+            <div class="flex items-center gap-2 text-xs">
+                <span class="text-cream-300">Language:</span>
+                <button onclick="setLanguage('hinglish', true)" class="px-2.5 py-1 rounded-lg bg-espresso-800 hover:bg-terracotta-600 transition-colors cursor-pointer">Hinglish</button>
+                <button onclick="setLanguage('hi', true)" class="px-2.5 py-1 rounded-lg bg-espresso-800 hover:bg-terracotta-600 transition-colors cursor-pointer">हिंदी</button>
+                <button onclick="setLanguage('en', true)" class="px-2.5 py-1 rounded-lg bg-espresso-800 hover:bg-terracotta-600 transition-colors cursor-pointer">English</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== TOPIC MINI-GUIDE MODAL ==================== -->
+    <div id="topic-modal" onclick="closeModalOnBackdrop(event)" class="hidden fixed inset-0 z-50 bg-espresso-900/60 backdrop-blur-sm p-4 flex items-center justify-center">
+        <div class="bg-cream-50 w-full max-w-xl rounded-3xl border border-cream-200 shadow-warm-lg overflow-hidden fade-in max-h-[90vh] flex flex-col">
+            <div class="p-6 sm:p-7 overflow-y-auto space-y-5">
+                <div class="flex items-start justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                        <span id="modal-icon" class="w-12 h-12 rounded-2xl bg-terracotta-50 flex items-center justify-center text-2xl shrink-0"></span>
+                        <div>
+                            <span id="modal-pillar-label" class="text-[11px] font-extrabold uppercase tracking-wider text-sage-700"></span>
+                            <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-espresso-900 leading-snug"></h3>
+                        </div>
+                    </div>
+                    <button onclick="forceCloseModal()" aria-label="Close" class="w-9 h-9 rounded-full bg-cream-200/70 hover:bg-cream-200 flex items-center justify-center text-espresso-900 cursor-pointer shrink-0">✕</button>
+                </div>
+
+                <p id="modal-body" class="text-sm sm:text-base text-espresso-700 leading-relaxed"></p>
+
+                <div class="rounded-2xl bg-sage-50 border border-sage-200 p-4 sm:p-5 space-y-1.5">
+                    <div class="text-xs font-extrabold uppercase tracking-wide text-sage-800 flex items-center gap-1.5">
+                        <span>✅</span> <span data-i18n="modal_action_title">Aaj Hi Try Karein (Practical Step)</span>
+                    </div>
+                    <p id="modal-action" class="text-sm font-medium text-espresso-900 leading-relaxed"></p>
+                </div>
+            </div>
+
+            <div class="px-6 py-4 bg-white border-t border-cream-200 flex justify-end">
+                <button onclick="forceCloseModal()" class="btn-tactile px-6 py-2.5 rounded-xl bg-espresso-900 hover:bg-espresso-800 text-white text-xs sm:text-sm font-bold cursor-pointer" data-i18n="modal_close">Samajh Gaya, Band Karein</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== COMPLETE APPLICATION LOGIC ==================== -->
+    <script>
+        /**
+         * Live Google Sheet & Google Form Q&A Configuration (Owner: Victor)
+         */
+        const GOOGLE_SHEET_ID = '1422HUG_9cAa9VQicVt0_VJHUUxvXQ4ZyMtbzJvR-NVE';
+        const OWNER_NAME = 'Victor';
+
+        // Connected Google Form for Public Q&A (triggers Gmail alert + appends to 'Form Responses 1' tab)
+        const QA_FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdDSUXwzqfPk9jHid_XlRtYY22TobXuugT_p_Jk06Xnz-McNA/formResponse';
+        const QA_ENTRY_NAME = 'entry.301647477';
+        const QA_ENTRY_QUESTION = 'entry.496191386';
+        const QA_SHEET_TAB = 'Form Responses 1';
+
+        /**
+         * Safe Google Analytics 4 Custom Click Event Tracker (G-C10R2WW65Q)
+         */
+        function trackEvent(eventName, params = {}) {
+            try {
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', eventName, params);
+                }
+            } catch (e) {
+                // Silently ignore if analytics is blocked by user's browser
+            }
+        }
+
+        /**
+         * Core Application State
+         */
+        let currentLang = 'hinglish';
+        let activePillarId = 'pillar2';
+        let activeCuriosityFilter = 'all';
+        let dailyInsightIndex = 0;
+        let activeLabTab = 'compass';
+        let selectedBqArea = 0;
+        let quizAnswers = {};
+        let selectedInterests = new Set([0, 1]);
+        let isSimRunning = false;
+        let simCancelToken = 0;
+        let likedThoughtIds = new Set();
+        let hasInitialized = false;
+        let sheetPosts = [];
+        let sheetStatus = 'loading';
+        let isTranslatingSheet = false;
+        let qaConversations = [];
+        let qaStatus = 'loading';
+        let pendingLocalQuestions = [];
+
+        /**
+         * Multilingual Category Labels for Daily Thoughts
+         */
+        const tagLabels = {
+            'Atomic Habits': { hinglish: 'Atomic Habits', hi: 'एटॉमिक हैबिट्स', en: 'Atomic Habits' },
+            'Political Awareness': { hinglish: 'Political Awareness', hi: 'राजनीतिक जागरूकता', en: 'Political Awareness' },
+            'Family Health': { hinglish: 'Family Health', hi: 'पारिवारिक स्वास्थ्य', en: 'Family Health' },
+            'Money & Games': { hinglish: 'Money & Games', hi: 'पैसा और खेल', en: 'Money & Games' },
+            'Rationality & Faith': { hinglish: 'Rationality & Faith', hi: 'तार्किकता और दृष्टिकोण', en: 'Rationality & Faith' },
+            'Daily Thought': { hinglish: 'Daily Thought', hi: 'दैनिक विचार', en: 'Daily Thought' }
+        };
+
+        /**
+         * Complete Trilingual UI Dictionary (Hinglish, Hindi, English)
+         */
+        const i18n = {
+            hinglish: {
+                brand_tagline: "Curated by Victor • Rational Soch",
+                nav_questions: "18 Sawaal",
+                nav_story: "Kahaani",
+                nav_pillars: "4 Pillars",
+                nav_daily: "Daily Thoughts",
+                nav_qa: "💬 Q&A Chat",
+                nav_lab: "Lab",
+                nav_community: "Baithak",
+                hero_badge: "Victor ki Rational Baithak mein swagat hai",
+                hero_title: 'Andhi bheed se alag, <span class="text-terracotta-600">saaf aur rational</span> soch ki ek dostana jagah.',
+                hero_subtitle: "Bina kisi gyaan-baazi ya judgment ke — science, Atomic Habits, political awareness, family health, aur paise ke sahi mental models saath mein seekhein, aur apni aane wali generation ko bhi rational banayein.",
+                hero_cta_primary: "18 Sawaal & Jawab Dekhein",
+                hero_cta_qa: "Victor Se Sawaal Poochhein",
+                hero_cta_sim: "Click Demo",
+                trust_1: "No Preaching, Sirf Clarity",
+                trust_2: "Science & Evidence First",
+                trust_3: "Ghar & Future Kids Ke Liye",
+                daily_card_tag: "☕ Chai Par Ek Mental Model",
+                daily_card_next: "Agla Idea",
+                daily_card_footer: "Har din thoda zyada clear ✨",
+                curiosity_kicker: "Is Page Par Kya Milega?",
+                curiosity_title: "Kya aap bhi isko jaanna chahte hain?",
+                curiosity_subtitle: "Neeche diye gaye 18 asli zindagi ke sawaalon ke practical jawab aapko isi page par milenge — kisi bhi sawaal par tap karein aur turant jawab padhein!",
+                curiosity_read_ans: "Jawab Dekhein →",
+                curiosity_ask_more: "Kya aapka koi aur sawaal hai? Seedha Victor se Q&A Chat mein poochhein →",
+                story_kicker: "Naam Ki Kahaani",
+                story_title: 'Hum "NonSamajikLaunde" kyun hain?',
+                founder_badge: "Founder & Owner",
+                founder_bio: "Rational thinking, healthy habits aur aware families ke liye ek chhoti si shuruat.",
+                story_note: "Naam thoda quirky hai, par dil aur soch sabke liye khuli hai — boys, girls, parents, sabka welcome hai!",
+                story_p1: 'Jab aap bina soche-samjhe chalne wali purani baaton par sawal karte hain — ya status game, addiction, aur WhatsApp forwards ke bajaay science aur logic chunte hain — toh samaj aksar kehta hai: "Yeh thode alag / non-samajik hain!"',
+                story_p2: "Humne usi tag ko pyaar se apna bana liya. Yeh shuruat un lambi dosti-wali baatchit se hui jahan mental models badalne par logon ki baaton mein maturity aur zindagi mein sukoon aaya. Ab hum milkar ek aisi community bana rahe hain jo khud ko, apne parivaar ko, aur future kids ko bachpan se rational banaye.",
+                vibe_1: "Sawal Poochna Allowed Hai",
+                vibe_2: "Har Faith & Perspective Ki Izzat",
+                vibe_3: "Ghar Se Shuru Hota Hai Badlaav",
+                pillars_kicker: "Knowledge Library",
+                pillars_title: "Humare 4 Mazboot Pillars",
+                pillars_subtitle: "Kisi bhi pillar par click karein aur har topic ka chhota, practical mini-guide padhein.",
+                read_more: "Mini-Guide Padhein →",
+                new_badge: "NEW ✨",
+                feed_kicker: "Victor's Daily Notes",
+                feed_title: "Daily Thoughts & Chai Notes",
+                feed_subtitle: "Victor ke roz ke observations, book insights, aur family reflections — seedha live updated.",
+                feed_refresh_btn: "Latest Thoughts Refresh Karein",
+                sheet_loading: "Latest thoughts load ho rahe hain...",
+                sheet_live: "Live Feed Active",
+                sheet_curated: "Curated by Victor",
+                feed_like: "Dil Se",
+                feed_live_tag: "Live ✨",
+                qa_kicker: "Open Q&A Chat",
+                qa_loading: "Q&A chat load ho raha hai...",
+                qa_live: "Live Q&A Active",
+                qa_ready: "Q&A Chat Ready",
+                qa_title: "Victor Se Poochhein — Public Q&A Baithak",
+                qa_subtitle: "Mann mein koi bhi rational, habit, career ya family sawaal ho toh neeche poochhein (chaahe Anonymous hokar). Victor ka jawab aate hi poori baat-cheet yahan sabko dikhegi!",
+                qa_refresh_btn: "Naye Jawab Refresh Karein",
+                qa_form_title: "Apna Sawaal Poochhein",
+                qa_form_sub: "Seedha Victor ko mail par pahunch jayega",
+                qa_name_label: "Aapka Naam (Optional)",
+                qa_name_ph: "Jaise: Rohit, Priya... ya khali chhod dein (Anonymous)",
+                qa_question_label: "Aapka Sawaal *",
+                qa_question_ph: "Apna koi bhi sawaal khulkar likhein — habits, ghar ki baatchit, science ya paise ke baare mein...",
+                qa_submit_btn: "Sawaal Bhejein",
+                qa_sending: "Bhej rahe hain...",
+                qa_privacy_note: "Spam se bachne ke liye aapka sawaal Victor ke jawab dene ke baad hi public chat mein dikhega.",
+                qa_sent_title: "Sawaal Victor Tak Pahunch Gaya!",
+                qa_sent_desc: "Victor ko Gmail par alert chala gaya hai. Jaise hi woh jawab likhenge, poori baat-cheet yahan public chat mein sabko dikhne lagegi.",
+                qa_live_badge: "Live Q&A ✨",
+                qa_starter_badge: "Example Chat",
+                qa_owner_reply: "Victor • Owner",
+                qa_pending_badge: "⏳ Aapka Bheja Hua Sawaal (Victor ke jawab ka intezaar)",
+                qa_toast_sent: "Shukriya! Aapka sawaal Victor ko Gmail par bhej diya gaya hai 📩",
+                qa_toast_refreshed: "Public Q&A chat refresh ho gaya! 💬",
+                qa_toast_empty: "Abhi koi naya answered Q&A nahi mila — pehla sawaal aap poochhein!",
+                lab_kicker: "Interactive Lab",
+                lab_title: "Khud Ko Check Karein — Bina Pressure Ke",
+                lab_subtitle: "2 chhote interactive tools jo aapko apni habits, thinking, aur burning question par clarity denge.",
+                lab_tab_1: "🧭 Rationality & Habit Check",
+                lab_tab_2: "🔥 Burning Question Card",
+                quiz_btn: "Mera Compass Result Dekhein",
+                quiz_reset: "Reset Quiz",
+                bq_step1: "1. Aapka Focus Area Chunein",
+                bq_step2: "2. Aapka Sabse Bada Burning Question Kya Hai?",
+                bq_step2_ph: "Jaise: Main apni phone addiction aur family health ko balance kaise karun?",
+                bq_step3: "3. Aaj Ka 2-Minute Action Step (Atomic Habit)",
+                bq_step3_ph: "Jaise: Sone se 30 min pehle phone doosre kamre mein rakhna.",
+                bq_btn: "Clarity Card Banayein ✨",
+                bq_copy: "📋 Clarity Card Copy Karein",
+                comm_kicker: "Community Baithak",
+                comm_title: "Aaiye, Saath Milkar Seekhte Hain",
+                comm_subtitle: "Chaahe aapko rational habits banani hon, ghar par healthy discussions shuru karne hon, ya future kids ke liye better environment banana ho — yahan sab dost hain.",
+                comm_name: "Aapka Naam",
+                comm_name_ph: "Jaise: Aarav, Priya...",
+                comm_contact: "Email ya Telegram/WhatsApp",
+                comm_contact_ph: "aapka@email.com ya @handle",
+                comm_interest: "Kin Topics Mein Interest Hai?",
+                comm_note: "Koi Sawaal ya Message? (Optional)",
+                comm_note_ph: "Apna koi burning question ya suggestion likhein...",
+                comm_promise: "🔒 Zero spam. Sirf thoughtful discussions aur weekly insights.",
+                comm_btn: "Baithak Join Karein ☕",
+                comm_done_title: "Baithak Mein Swagat Hai!",
+                comm_done_again: "Ek Aur Response Bhejein",
+                footer_quote: "Rational Soch • Healthy Families • Curious Future Generation",
+                footer_owner: "© 2026 Founded & Curated by Victor • NonSamajikLaunde",
+                modal_action_title: "Aaj Hi Try Karein (Practical Step)",
+                modal_close: "Samajh Gaya, Band Karein",
+                toast_lang: "Language Hinglish mein badal gayi! ☕",
+                toast_copied: "Clarity Card clipboard par copy ho gaya! 📋",
+                toast_quiz_warn: "Pehle saare 4 sawaalon ke jawab chunein!",
+                toast_joined: "Shukriya! Aapka Baithak request save ho gaya 🎉",
+                toast_sheet_refreshed: "Victor ke latest thoughts refresh ho gaye! ✨",
+                toast_sheet_empty: "Abhi Sheet mein koi nayi row nahi mili — curated notes dikh rahe hain.",
+                toast_sheet_error: "Sheet sync nahi ho payi — check karein ki Sheet 'Anyone with the link → Viewer' hai.",
+                sim_step1: "Step 1/4: Live Language Switch (हिंदी) click kar rahe hain...",
+                sim_step2: "Step 2/4: Wapas Hinglish mein switch kar rahe hain...",
+                sim_step3: "Step 3/4: Pillar 2 ka 'Atomic Habits' Mini-Guide khol rahe hain...",
+                sim_step4: "Step 4/4: Daily Thoughts feed mein 'Dil Se' appreciate kar rahe hain...",
+                sim_done: "✨ Click Simulation Poora Hua! Ab aap khud try karein."
+            },
+            hi: {
+                brand_tagline: "Victor द्वारा संचालित • तार्किक सोच",
+                nav_questions: "18 सवाल",
+                nav_story: "कहानी",
+                nav_pillars: "4 स्तंभ",
+                nav_daily: "दैनिक विचार",
+                nav_qa: "💬 Q&A चैट",
+                nav_lab: "लैब",
+                nav_community: "बैठक",
+                hero_badge: "Victor की तार्किक बैठक में आपका स्वागत है",
+                hero_title: 'भीड़ से अलग, <span class="text-terracotta-600">स्पष्ट और तार्किक</span> सोच की एक आत्मीय जगह।',
+                hero_subtitle: "बिना किसी उपदेश या जजमेंट के — विज्ञान, एटॉमिक हैबिट्स, राजनीतिक जागरूकता, पारिवारिक स्वास्थ्य और धन की सही समझ साथ मिलकर सीखें, और आने वाली पीढ़ी को भी तार्किक बनाएँ।",
+                hero_cta_primary: "18 सवाल और उत्तर देखें",
+                hero_cta_qa: "Victor से सवाल पूछें",
+                hero_cta_sim: "क्लिक डेमो",
+                trust_1: "उपदेश नहीं, केवल स्पष्टता",
+                trust_2: "विज्ञान और प्रमाण पहले",
+                trust_3: "परिवार और बच्चों के लिए",
+                daily_card_tag: "☕ चाय पर एक मेंटल मॉडल",
+                daily_card_next: "अगला विचार",
+                daily_card_footer: "हर दिन थोड़ा और स्पष्ट ✨",
+                curiosity_kicker: "इस पेज पर क्या मिलेगा?",
+                curiosity_title: "क्या आप भी इसको जानना चाहते हैं?",
+                curiosity_subtitle: "नीचे दिए गए 18 व्यावहारिक सवालों के स्पष्ट उत्तर आपको इसी पेज पर मिलेंगे — किसी भी सवाल पर क्लिक करें और तुरंत उत्तर पढ़ें!",
+                curiosity_read_ans: "उत्तर देखें →",
+                curiosity_ask_more: "क्या आपके मन में कोई और सवाल है? सीधे Victor से Q&A चैट में पूछें →",
+                story_kicker: "नाम की कहानी",
+                story_title: 'हम "NonSamajikLaunde" क्यों हैं?',
+                founder_badge: "संस्थापक (Founder)",
+                founder_bio: "तार्किक सोच, स्वस्थ आदतों और जागरूक परिवारों के लिए एक विनम्र पहल।",
+                story_note: "नाम थोड़ा अनोखा है, पर यहाँ हर व्यक्ति — युवा, महिलाएँ और अभिभावक — का दिल से स्वागत है!",
+                story_p1: 'जब आप बिना सोचे-समझे चली आ रही बातों पर सवाल करते हैं — और दिखावे या अफवाहों के बजाय विज्ञान व तर्क चुनते हैं — तो समाज अक्सर कहता है कि ये "थोड़े अलग / गैर-सामाजिक" हैं।',
+                story_p2: "हमने उसी शब्द को सकारात्मक पहचान बना लिया। यह पहल दोस्तों के साथ होने वाली गहरी बातचीत से शुरू हुई, जिसने सोच में परिपक्वता लाई। अब हमारा लक्ष्य एक ऐसा समुदाय बनाना है जो खुद को, अपने परिवार को और बच्चों को बचपन से तार्किक बनाए।",
+                vibe_1: "सवाल पूछने की पूरी आज़ादी",
+                vibe_2: "हर आस्था और दृष्टिकोण का सम्मान",
+                vibe_3: "बदलाव की शुरुआत घर से",
+                pillars_kicker: "ज्ञान पुस्तकालय",
+                pillars_title: "हमारे 4 मुख्य स्तंभ",
+                pillars_subtitle: "किसी भी स्तंभ पर क्लिक करें और हर विषय का सरल, व्यावहारिक मिनी-गाइड पढ़ें।",
+                read_more: "मिनी-गाइड पढ़ें →",
+                new_badge: "नया ✨",
+                feed_kicker: "Victor के दैनिक नोट्स",
+                feed_title: "दैनिक विचार और चाय नोट्स",
+                feed_subtitle: "Victor के रोज़ाना के अनुभव, किताबों की सीख और पारिवारिक संवाद — सीधे लाइव अपडेट।",
+                feed_refresh_btn: "नए विचार रिफ्रेश करें",
+                sheet_loading: "नए विचार लोड हो रहे हैं...",
+                sheet_live: "लाइव फीड सक्रिय",
+                sheet_curated: "Victor द्वारा संकलित",
+                feed_like: "पसंद आया",
+                feed_live_tag: "लाइव ✨",
+                qa_kicker: "ओपन Q&A चैट",
+                qa_loading: "Q&A चैट लोड हो रहा है...",
+                qa_live: "लाइव Q&A सक्रिय",
+                qa_ready: "Q&A चैट तैयार",
+                qa_title: "Victor से पूछें — पब्लिक Q&A बैठक",
+                qa_subtitle: "मन में कोई भी तार्किक, आदत, करियर या पारिवारिक सवाल हो तो नीचे पूछें (चाहे बिना नाम बताए)। Victor का उत्तर आते ही पूरी बातचीत यहाँ सबको दिखेगी!",
+                qa_refresh_btn: "नए उत्तर रिफ्रेश करें",
+                qa_form_title: "अपना सवाल पूछें",
+                qa_form_sub: "सीधे Victor को ईमेल पर पहुँच जाएगा",
+                qa_name_label: "आपका नाम (वैकल्पिक)",
+                qa_name_ph: "जैसे: रोहित, प्रिया... या खाली छोड़ दें (अनाम)",
+                qa_question_label: "आपका सवाल *",
+                qa_question_ph: "अपना कोई भी सवाल खुलकर लिखें — आदतें, पारिवारिक संवाद, विज्ञान या धन के बारे में...",
+                qa_submit_btn: "सवाल भेजें",
+                qa_sending: "भेजा जा रहा है...",
+                qa_privacy_note: "स्पैम से बचने के लिए आपका सवाल Victor के उत्तर देने के बाद ही पब्लिक चैट में दिखेगा।",
+                qa_sent_title: "सवाल Victor तक पहुँच गया!",
+                qa_sent_desc: "Victor को जीमेल पर सूचना मिल गई है। जैसे ही वे उत्तर लिखेंगे, पूरी बातचीत यहाँ पब्लिक चैट में सबको दिखेगी।",
+                qa_live_badge: "लाइव Q&A ✨",
+                qa_starter_badge: "उदाहरण संवाद",
+                qa_owner_reply: "Victor • संस्थापक",
+                qa_pending_badge: "⏳ आपका भेजा हुआ सवाल (Victor के उत्तर की प्रतीक्षा में)",
+                qa_toast_sent: "धन्यवाद! आपका सवाल Victor को जीमेल पर भेज दिया गया है 📩",
+                qa_toast_refreshed: "पब्लिक Q&A चैट रिफ्रेश हो गया! 💬",
+                qa_toast_empty: "अभी कोई नया उत्तर नहीं मिला — पहला सवाल आप पूछें!",
+                lab_kicker: "इंटरैक्टिव लैब",
+                lab_title: "स्वयं को परखें — बिना किसी दबाव के",
+                lab_subtitle: "दो सरल इंटरैक्टिव टूल्स जो आपकी आदतों, सोच और मुख्य सवाल पर स्पष्टता देंगे।",
+                lab_tab_1: "🧭 तार्किकता और आदत जाँच",
+                lab_tab_2: "🔥 बर्निंग क्वेश्चन कार्ड",
+                quiz_btn: "मेरा परिणाम देखें",
+                quiz_reset: "दोबारा शुरू करें",
+                bq_step1: "1. अपना मुख्य विषय चुनें",
+                bq_step2: "2. आपका सबसे बड़ा सवाल (Burning Question) क्या है?",
+                bq_step2_ph: "जैसे: मैं अपने परिवार के स्वास्थ्य और अपनी आदतों को बेहतर कैसे बनाऊँ?",
+                bq_step3: "3. आज का 2-मिनट का कदम (Atomic Habit)",
+                bq_step3_ph: "जैसे: सोने से 30 मिनट पहले फोन दूसरे कमरे में रखना।",
+                bq_btn: "क्लैरिटी कार्ड बनाएँ ✨",
+                bq_copy: "📋 क्लैरिटी कार्ड कॉपी करें",
+                comm_kicker: "समुदाय बैठक",
+                comm_title: "आइए, साथ मिलकर सीखते हैं",
+                comm_subtitle: "अच्छी आदतें बनाना हो, घर में जागरूक चर्चा शुरू करनी हो, या बच्चों को वैज्ञानिक दृष्टिकोण देना हो — यहाँ सब मित्र हैं।",
+                comm_name: "आपका नाम",
+                comm_name_ph: "जैसे: आरव, प्रिया...",
+                comm_contact: "ईमेल या टेलीग्राम/व्हाट्सएप",
+                comm_contact_ph: "aapka@email.com या @handle",
+                comm_interest: "किन विषयों में रुचि है?",
+                comm_note: "कोई सवाल या संदेश? (वैकल्पिक)",
+                comm_note_ph: "अपना कोई विचार या सुझाव लिखें...",
+                comm_promise: "🔒 कोई स्पैम नहीं। केवल सार्थक चर्चाएँ और साप्ताहिक नोट्स।",
+                comm_btn: "बैठक से जुड़ें ☕",
+                comm_done_title: "बैठक में स्वागत है!",
+                comm_done_again: "एक और संदेश भेजें",
+                footer_quote: "तार्किक सोच • स्वस्थ परिवार • जिज्ञासु नई पीढ़ी",
+                footer_owner: "© 2026 संस्थापक और क्यूरेटर: Victor • NonSamajikLaunde",
+                modal_action_title: "आज ही आज़माएँ (व्यावहारिक कदम)",
+                modal_close: "समझ गया, बंद करें",
+                toast_lang: "भाषा हिंदी में बदल गई है! ☕",
+                toast_copied: "क्लैरिटी कार्ड कॉपी हो गया! 📋",
+                toast_quiz_warn: "कृपया सभी 4 प्रश्नों के उत्तर चुनें!",
+                toast_joined: "धन्यवाद! आपका अनुरोध सुरक्षित कर लिया गया है 🎉",
+                toast_sheet_refreshed: "Victor के नए विचार अपडेट हो गए! ✨",
+                toast_sheet_empty: "शीट में अभी कोई नई पोस्ट नहीं है — संकलित विचार दिख रहे हैं।",
+                toast_sheet_error: "शीट सिंक नहीं हो पाई — कृपया जाँचें कि शीट 'Anyone with the link → Viewer' है।",
+                sim_step1: "कदम 1/4: हिंदी भाषा बटन पर क्लिक कर रहे हैं...",
+                sim_step2: "कदम 2/4: वापस Hinglish में बदल रहे हैं...",
+                sim_step3: "कदम 3/4: स्तंभ 2 का 'एटॉमिक हैबिट्स' मिनी-गाइड खोल रहे हैं...",
+                sim_step4: "कदम 4/4: दैनिक विचार फीड को पसंद कर रहे हैं...",
+                sim_done: "✨ क्लिक सिमुलेशन पूरा हुआ! अब आप स्वयं आज़माएँ।"
+            },
+            en: {
+                brand_tagline: "Curated by Victor • Rational Thinking",
+                nav_questions: "18 Questions",
+                nav_story: "Story",
+                nav_pillars: "4 Pillars",
+                nav_daily: "Daily Notes",
+                nav_qa: "💬 Q&A Chat",
+                nav_lab: "Lab",
+                nav_community: "Baithak",
+                hero_badge: "Welcome to Victor’s Rational Baithak",
+                hero_title: 'Step away from blind norms into a <span class="text-terracotta-600">warm, rational</span> space.',
+                hero_subtitle: "No preaching, no judgment — just science, Atomic Habits, political awareness, family health, and smart financial mental models to guide ourselves, our families, and future kids.",
+                hero_cta_primary: "Explore 18 Questions",
+                hero_cta_qa: "Ask Victor a Question",
+                hero_cta_sim: "Click Demo",
+                trust_1: "Zero Preaching, Pure Clarity",
+                trust_2: "Science & Evidence First",
+                trust_3: "For Homes & Future Kids",
+                daily_card_tag: "☕ Mental Model Over Chai",
+                daily_card_next: "Next Idea",
+                daily_card_footer: "A little clearer every day ✨",
+                curiosity_kicker: "What You Will Discover Here",
+                curiosity_title: "Do you also want to know the answers to these?",
+                curiosity_subtitle: "Every practical question below is answered right on this page — tap any question to jump straight to its mini-guide or section!",
+                curiosity_read_ans: "See Answer →",
+                curiosity_ask_more: "Have a different question? Ask Victor directly in the Public Q&A Chat →",
+                story_kicker: "Behind The Name",
+                story_title: 'Why "NonSamajikLaunde"?',
+                founder_badge: "Founder & Owner",
+                founder_bio: "A humble initiative for rational thinking, healthy habits, and aware families.",
+                story_note: "The name is playful, and the door is wide open for everyone — men, women, students, and parents alike!",
+                story_p1: 'Whenever you question unexamined traditions — choosing evidence, honest conversations, and healthy habits over status games or forwards — society playfully labels you "non-samajik" (unconventional).',
+                story_p2: "We embraced that label warmly. Born from real friendships where better mental models led to noticeable maturity and calmer lives, this space helps people guide themselves, their families, and children to grow up rational from day one.",
+                vibe_1: "Curiosity Always Welcome",
+                vibe_2: "Respect Across All Faiths",
+                vibe_3: "Change Begins at Home",
+                pillars_kicker: "Knowledge Library",
+                pillars_title: "Our 4 Core Pillars",
+                pillars_subtitle: "Select any pillar below and click a topic card to open a practical mini-guide.",
+                read_more: "Read Mini-Guide →",
+                new_badge: "NEW ✨",
+                feed_kicker: "Victor's Daily Notes",
+                feed_title: "Daily Thoughts & Chai Notes",
+                feed_subtitle: "Everyday observations, book reflections, and family dialogues by Victor — updated live.",
+                feed_refresh_btn: "Refresh Latest Thoughts",
+                sheet_loading: "Syncing latest notes...",
+                sheet_live: "Live Feed Active",
+                sheet_curated: "Curated by Victor",
+                feed_like: "Appreciate",
+                feed_live_tag: "Live ✨",
+                qa_kicker: "Open Q&A Chat",
+                qa_loading: "Loading Q&A chat...",
+                qa_live: "Live Q&A Active",
+                qa_ready: "Q&A Chat Ready",
+                qa_title: "Ask Victor — Public Q&A Baithak",
+                qa_subtitle: "Got a question about habits, family conversations, science, or money? Ask below (even anonymously). Once Victor replies, the full conversation appears here for everyone!",
+                qa_refresh_btn: "Refresh New Replies",
+                qa_form_title: "Ask Your Question",
+                qa_form_sub: "Delivered straight to Victor’s email",
+                qa_name_label: "Your Name (Optional)",
+                qa_name_ph: "e.g., Rohit, Priya... or leave blank for Anonymous",
+                qa_question_label: "Your Question *",
+                qa_question_ph: "Ask anything openly — habits, family talks, critical thinking, health or money...",
+                qa_submit_btn: "Send Question",
+                qa_sending: "Sending...",
+                qa_privacy_note: "To keep this space spam-free, your question becomes public once Victor posts his reply.",
+                qa_sent_title: "Question Sent to Victor!",
+                qa_sent_desc: "Victor has received an email alert. As soon as he replies, the full Q&A thread will appear publicly right here.",
+                qa_live_badge: "Live Q&A ✨",
+                qa_starter_badge: "Sample Q&A",
+                qa_owner_reply: "Victor • Owner",
+                qa_pending_badge: "⏳ Your Submitted Question (Waiting for Victor’s Reply)",
+                qa_toast_sent: "Thank you! Your question has been sent to Victor via email 📩",
+                qa_toast_refreshed: "Public Q&A chat refreshed! 💬",
+                qa_toast_empty: "No new answered Q&As yet — be the first to ask!",
+                lab_kicker: "Interactive Lab",
+                lab_title: "Gentle Self-Reflection Tools",
+                lab_subtitle: "Two quick interactive exercises to bring clarity to your habits, thinking, and burning questions.",
+                lab_tab_1: "🧭 Rationality & Habit Check",
+                lab_tab_2: "🔥 Burning Question Card",
+                quiz_btn: "See My Compass Result",
+                quiz_reset: "Reset Quiz",
+                bq_step1: "1. Pick Your Focus Area",
+                bq_step2: "2. What Is Your Biggest Burning Question?",
+                bq_step2_ph: "e.g., How do I build consistent family health habits without nagging?",
+                bq_step3: "3. Today's 2-Minute Action Step (Atomic Habit)",
+                bq_step3_ph: "e.g., Take a 15-minute phone-free walk with family after dinner.",
+                bq_btn: "Build Clarity Card ✨",
+                bq_copy: "📋 Copy Clarity Card",
+                comm_kicker: "Community Baithak",
+                comm_title: "Let’s Learn & Grow Together",
+                comm_subtitle: "Whether you want better daily habits, calmer family discussions, or rational parenting tools — pull up a chair.",
+                comm_name: "Your Name",
+                comm_name_ph: "e.g., Aarav, Priya...",
+                comm_contact: "Email or Telegram/WhatsApp",
+                comm_contact_ph: "you@email.com or @handle",
+                comm_interest: "Topics You Care About",
+                comm_note: "Any Question or Note? (Optional)",
+                comm_note_ph: "Share a burning question or topic you'd love to explore...",
+                comm_promise: "🔒 Zero spam. Only thoughtful conversations and weekly insights.",
+                comm_btn: "Join the Baithak ☕",
+                comm_done_title: "Welcome to the Baithak!",
+                comm_done_again: "Submit Another Response",
+                footer_quote: "Rational Thinking • Healthy Families • Curious Future Generation",
+                footer_owner: "© 2026 Founded & Curated by Victor • NonSamajikLaunde",
+                modal_action_title: "Try This Today (Practical Step)",
+                modal_close: "Got It, Close",
+                toast_lang: "Switched language to English! ☕",
+                toast_copied: "Clarity Card copied to clipboard! 📋",
+                toast_quiz_warn: "Please answer all 4 questions first!",
+                toast_joined: "Thank you! Your Baithak request has been noted 🎉",
+                toast_sheet_refreshed: "Victor's latest thoughts refreshed! ✨",
+                toast_sheet_empty: "No new rows in the sheet yet — showing curated notes.",
+                toast_sheet_error: "Couldn't sync sheet — make sure it's set to 'Anyone with the link → Viewer'.",
+                sim_step1: "Step 1/4: Clicking the Hindi switcher button...",
+                sim_step2: "Step 2/4: Switching smoothly back to Hinglish...",
+                sim_step3: "Step 3/4: Opening Pillar 2's 'Atomic Habits' Mini-Guide...",
+                sim_step4: "Step 4/4: Clicking Appreciate on a Daily Thought...",
+                sim_done: "✨ Click Simulation Complete! Feel free to explore."
+            }
+        };
+
+        /**
+         * 18 Starting Questions Mapped Directly to Every Piece of Content on This Page
+         */
+        const curiosityFilterDefs = [
+            { id: 'all', label: { hinglish: '✨ Sabhi 18 Sawaal', hi: '✨ सभी 18 सवाल', en: '✨ All 18 Questions' } },
+            { id: 'habits_health', label: { hinglish: '⚛️ Habits, Mind & Health', hi: '⚛️ आदतें, मन और स्वास्थ्य', en: '⚛️ Habits, Mind & Health' } },
+            { id: 'rational_money', label: { hinglish: '🧠 Rationality & Money', hi: '🧠 तार्किकता और धन', en: '🧠 Rationality & Money' } },
+            { id: 'family_baithak', label: { hinglish: '🏡 Family, Kids & Baithak', hi: '🏡 परिवार, बच्चे और बैठक', en: '🏡 Family, Kids & Baithak' } }
+        ];
+
+        const curiosityQuestionsData = [
+            {
+                num: 1,
+                cat: 'family_baithak',
+                icon: '☕',
+                q: {
+                    hinglish: '"NonSamajikLaunde" naam kyun rakha gaya — kya yeh samaj ke khilaaf hai?',
+                    hi: '"NonSamajikLaunde" नाम क्यों रखा गया — क्या यह समाज के विरुद्ध है?',
+                    en: 'Why is this space named "NonSamajikLaunde" — is it against society?'
+                },
+                action: { type: 'scroll', target: '#why-name' }
+            },
+            {
+                num: 2,
+                cat: 'family_baithak',
+                icon: '🤝',
+                q: {
+                    hinglish: 'Kya yahan sirf ladke jud sakte hain, ya girls aur parents ka bhi welcome hai?',
+                    hi: 'क्या यहाँ केवल लड़के जुड़ सकते हैं, या महिलाओं और अभिभावकों का भी स्वागत है?',
+                    en: 'Is this community only for guys, or are women and parents welcome too?'
+                },
+                action: { type: 'scroll', target: '#why-name' }
+            },
+            {
+                num: 3,
+                cat: 'rational_money',
+                icon: '🔥',
+                q: {
+                    hinglish: 'Bheed ke goals chhodkar apna asli "Burning Question" aur life direction kaise pehchanein?',
+                    hi: 'भीड़ के लक्ष्यों को छोड़कर अपना असली "बर्निंग क्वेश्चन" और दिशा कैसे पहचानें?',
+                    en: 'How do you separate borrowed goals from your real "Burning Question"?'
+                },
+                action: { type: 'modal', pillarId: 'pillar1', topicIdx: 0 }
+            },
+            {
+                num: 4,
+                cat: 'rational_money',
+                icon: '🕊️',
+                q: {
+                    hinglish: 'Alag faith, dharm ya culture ke logon ke vichar bina gusse aur debate ke kaise samjhein?',
+                    hi: 'अलग आस्था, धर्म या पृष्ठभूमि के लोगों के विचार बिना बहस के कैसे समझें?',
+                    en: 'How can we listen to other faiths and viewpoints without turning it into an argument?'
+                },
+                action: { type: 'modal', pillarId: 'pillar1', topicIdx: 1 }
+            },
+            {
+                num: 5,
+                cat: 'rational_money',
+                icon: '🔍',
+                q: {
+                    hinglish: 'Confirmation bias aur WhatsApp ke viral forwards ke jaal se apne dimaag ko kaise bachayein?',
+                    hi: 'पूर्वाग्रह (Confirmation Bias) और वायरल व्हाट्सएप अफवाहों से खुद को कैसे बचाएँ?',
+                    en: 'How do you spot confirmation bias and avoid falling for viral forwards?'
+                },
+                action: { type: 'modal', pillarId: 'pillar1', topicIdx: 2 }
+            },
+            {
+                num: 6,
+                cat: 'habits_health',
+                icon: '⚛️',
+                q: {
+                    hinglish: 'Bina willpower ke roz 1% behtar hone wali Atomic Habits (4 Laws & Habit Stacking) kaise banayein?',
+                    hi: 'बिना इच्छाशक्ति के रोज़ 1% बेहतर बनने वाली एटॉमिक हैबिट्स कैसे विकसित करें?',
+                    en: 'How do Atomic Habits (4 Laws & Habit Stacking) work without relying on willpower?'
+                },
+                action: { type: 'modal', pillarId: 'pillar2', topicIdx: 0 }
+            },
+            {
+                num: 7,
+                cat: 'family_baithak',
+                icon: '🗳️',
+                q: {
+                    hinglish: 'Ghar par dinner table mein bina ladai ya party-baazi ke political awareness par shant baat kaise karein?',
+                    hi: 'घर पर बिना विवाद के राजनीति, शिक्षा और नीतियों पर शांत चर्चा कैसे करें?',
+                    en: 'How do you discuss politics and civic policies calmly at the family dinner table?'
+                },
+                action: { type: 'modal', pillarId: 'pillar2', topicIdx: 1 }
+            },
+            {
+                num: 8,
+                cat: 'habits_health',
+                icon: '🥗',
+                q: {
+                    hinglish: 'Maa-baap aur family ko bimari aane se pehle healthy rakhne ke 4 sabse zaroori steps kya hain?',
+                    hi: 'माता-पिता और परिवार को बीमारी से पहले स्वस्थ रखने के 4 ज़रूरी व्यावहारिक कदम क्या हैं?',
+                    en: 'What are the 4 most practical preventive steps to keep parents and family healthy?'
+                },
+                action: { type: 'modal', pillarId: 'pillar2', topicIdx: 2 }
+            },
+            {
+                num: 9,
+                cat: 'habits_health',
+                icon: '⚖️',
+                q: {
+                    hinglish: 'Endless reels, phone ya addiction ke baad khali-pan kyun lagta hai (Pleasure-Pain Balance), aur reset kaise karein?',
+                    hi: 'लगातार रील्स या किसी लत के बाद मन में खालीपन क्यों लगता है और डोपामिन संतुलन कैसे लौटाएँ?',
+                    en: 'Why do endless reels leave us empty (Pleasure-Pain Balance), and how do you reset dopamine?'
+                },
+                action: { type: 'modal', pillarId: 'pillar2', topicIdx: 3 }
+            },
+            {
+                num: 10,
+                cat: 'habits_health',
+                icon: '🩺',
+                q: {
+                    hinglish: 'Bina sharm aur stigma ke scientific sex education, consent aur gender sensitivity ko ghar mein kaise normal banayein?',
+                    hi: 'बिना झिझक के वैज्ञानिक यौन शिक्षा, सहमति (Consent) और लैंगिक समानता को कैसे समझें?',
+                    en: 'How do we normalize stigma-free scientific sex education, consent, and gender sensitivity?'
+                },
+                action: { type: 'modal', pillarId: 'pillar2', topicIdx: 4 }
+            },
+            {
+                num: 11,
+                cat: 'rational_money',
+                icon: '🎭',
+                q: {
+                    hinglish: 'EMI aur dikhawe ka "Status Game" chhodkar asli freedom dene wala "Money Game" kaise khelein?',
+                    hi: 'ईएमआई और दिखावे का "स्टेटस गेम" छोड़कर आज़ादी देने वाला "मनी गेम" कैसे खेलें?',
+                    en: 'What is the real difference between the zero-sum Status Game and the Wealth Game?'
+                },
+                action: { type: 'modal', pillarId: 'pillar3', topicIdx: 0 }
+            },
+            {
+                num: 12,
+                cat: 'rational_money',
+                icon: '🎯',
+                q: {
+                    hinglish: 'Paisa, career ya life ki free salah maanne se pehle "Skin in the Game" kaise check karein?',
+                    hi: 'पैसा, करियर या जीवन की मुफ़्त सलाह मानने से पहले "स्किन इन द गेम" कैसे परखें?',
+                    en: 'How does the "Skin in the Game" rule protect you from bad financial or life advice?'
+                },
+                action: { type: 'modal', pillarId: 'pillar3', topicIdx: 1 }
+            },
+            {
+                num: 13,
+                cat: 'rational_money',
+                icon: '🏦',
+                q: {
+                    hinglish: 'Emergency fund, family insurance aur income ka 10% auto-save karke financial shanti kaise banayein?',
+                    hi: 'इमरजेंसी फंड, परिवार के बीमा और नियमित बचत से आर्थिक शांति कैसे पाएँ?',
+                    en: 'What are the 3 basic saving habits (emergency fund, insurance, auto-save) for financial calm?'
+                },
+                action: { type: 'modal', pillarId: 'pillar3', topicIdx: 2 }
+            },
+            {
+                num: 14,
+                cat: 'family_baithak',
+                icon: '🌟',
+                q: {
+                    hinglish: 'Bachon ko "Chup raho" kehne ke bajaay unme "Kyun?" poochhne ki curiosity kaise jagayein?',
+                    hi: 'बच्चों को टोकने के बजाय उनमें "क्यों?" पूछने की वैज्ञानिक जिज्ञासा कैसे जगाएँ?',
+                    en: 'How can parents nurture a child’s natural "Why?" instead of shutting down curiosity?'
+                },
+                action: { type: 'modal', pillarId: 'pillar4', topicIdx: 0 }
+            },
+            {
+                num: 15,
+                cat: 'family_baithak',
+                icon: '🫶',
+                q: {
+                    hinglish: 'Ghar mein aisa safe mahaul kaise banayein jahan galti hone par dar ya jhooth nahi, balki khulkar baat ho?',
+                    hi: 'घर में ऐसा सुरक्षित माहौल कैसे बनाएँ जहाँ गलती होने पर डर नहीं, बल्कि खुला संवाद हो?',
+                    en: 'How do you build a safe home culture where mistakes lead to honesty instead of secrecy?'
+                },
+                action: { type: 'modal', pillarId: 'pillar4', topicIdx: 1 }
+            },
+            {
+                num: 16,
+                cat: 'family_baithak',
+                icon: '🔭',
+                q: {
+                    hinglish: 'Andhvishwas ki jagah bachpan se nature, taaron aur chhote experiments se scientific temper kaise dein?',
+                    hi: 'अंधविश्वास के बजाय बचपन से प्रकृति और छोटे प्रयोगों द्वारा वैज्ञानिक दृष्टिकोण कैसे दें?',
+                    en: 'How do everyday terrace stargazing and kitchen experiments build scientific temper in kids?'
+                },
+                action: { type: 'modal', pillarId: 'pillar4', topicIdx: 2 }
+            },
+            {
+                num: 17,
+                cat: 'habits_health',
+                icon: '🧭',
+                q: {
+                    hinglish: 'Apni habits aur rational thinking ka 2-minute score kaise check karein aur apna Clarity Card kaise banayein?',
+                    hi: 'अपनी आदतों और तार्किक सोच का 2-मिनट स्कोर कैसे जाँचें और क्लैरिटी कार्ड कैसे बनाएँ?',
+                    en: 'How can you score your current habits and create a shareable Burning Question Clarity Card?'
+                },
+                action: { type: 'scroll', target: '#lab' }
+            },
+            {
+                num: 18,
+                cat: 'family_baithak',
+                icon: '💬',
+                q: {
+                    hinglish: 'Kya aap apna koi bhi personal ya rational sawaal seedha Victor se (chaahe Anonymous hokar) poochh sakte hain?',
+                    hi: 'क्या आप अपना कोई भी निजी या तार्किक सवाल सीधे Victor से (अनाम रहकर भी) पूछ सकते हैं?',
+                    en: 'Can you ask Victor your own personal or rational question publicly or anonymously?'
+                },
+                action: { type: 'scroll', target: '#qa-baithak' }
+            }
+        ];
+
+        /**
+         * Hero Rotating Daily Mental Models
+         */
+        const dailyInsights = [
+            {
+                tag: { hinglish: "Atomic Habits", hi: "एटॉमिक हैबिट्स", en: "Atomic Habits" },
+                title: { hinglish: "Goals nahi, Systems aapki zindagi badalte hain.", hi: "लक्ष्य नहीं, सही सिस्टम जीवन बदलते हैं।", en: "You don't rise to your goals; you fall to your systems." },
+                body: { hinglish: "Roz 1% behtar hone ke liye willpower nahi, sahi environment chahiye — achhi aadat ko aasaan aur buri ko mushkil banao.", hi: "रोज़ 1% बेहतर बनने के लिए केवल इच्छाशक्ति नहीं, बल्कि सही माहौल ज़रूरी है — अच्छी आदत को आसान बनाएँ।", en: "Improving 1% daily relies on environment design, not willpower — make good habits obvious and effortless." }
+            },
+            {
+                tag: { hinglish: "Political Awareness", hi: "राजनीतिक जागरूकता", en: "Political Awareness" },
+                title: { hinglish: "Ghar par politics par baat karein — party par nahi, policies par.", hi: "घर पर राजनीति की बात करें — पार्टी नहीं, नीतियों पर।", en: "Talk politics at home — focus on policies, not parties." },
+                body: { hinglish: "Chai par shant tareeke se budget, education, aur healthcare par charcha karna poore parivaar ko WhatsApp forwards se bachata hai.", hi: "परिवार के साथ शांत मन से शिक्षा, स्वास्थ्य और बजट पर चर्चा करना सभी को अफवाहों से बचाता है।", en: "Calm family chats about schools, healthcare, and budgets immunize everyone against viral misinformation." }
+            },
+            {
+                tag: { hinglish: "Family Health", hi: "पारिवारिक स्वास्थ्य", en: "Family Health" },
+                title: { hinglish: "Health sirf gym nahi — ghar ka kitchen aur neend hai.", hi: "स्वास्थ्य केवल जिम नहीं — घर का भोजन और नींद है।", en: "Family health starts in the kitchen and sleep schedule." },
+                body: { hinglish: "Parents ka saal mein ek baar full blood test, kam sugar, aur dinner ke baad 15-min walk — sabse bada health investment hai.", hi: "माता-पिता की वार्षिक स्वास्थ्य जाँच, कम चीनी और रात को साथ टहलना सबसे बड़ा स्वास्थ्य निवेश है।", en: "Annual preventive blood tests for parents, lower hidden sugar, and a 15-minute post-dinner walk change everything." }
+            },
+            {
+                tag: { hinglish: "Money vs Status", hi: "धन बनाम दिखावा", en: "Money vs Status" },
+                title: { hinglish: "Status Game aapko gareeb rakhta hai, Money Game azaad.", hi: "दिखावे का खेल तनाव देता है, धन की समझ आज़ादी।", en: "Status games keep you trapped; wealth games buy freedom." },
+                body: { hinglish: "Doosron ko impress karne ke liye EMI par cheezein lena Status Game hai. Saving aur compounding se shanti kharidna Wealth Game.", hi: "दूसरों को दिखाने के लिए कर्ज लेना स्टेटस गेम है। बचत और समझदारी से समय व शांति पाना वेल्थ गेम है।", en: "Buying liabilities to impress strangers is a status game. Saving consistently to buy time and peace is the wealth game." }
+            },
+            {
+                tag: { hinglish: "Pleasure-Pain Balance", hi: "सुख-दुख संतुलन", en: "Pleasure-Pain Balance" },
+                title: { hinglish: "Zyada cheap dopamine dimaag ko thaka deta hai.", hi: "अत्यधिक सस्ता डोपामिन मन को थका देता है।", en: "Too much cheap dopamine drains your drive." },
+                body: { hinglish: "Endless reels dekhne ke baad khali-pan kyun lagta hai? Kyunki dimaag ka pleasure-pain tarazu doosri taraf jhuk jata hai.", hi: "लगातार रील्स देखने के बाद खालीपन इसलिए लगता है क्योंकि मस्तिष्क का सुख-दुख संतुलन बिगड़ जाता है।", en: "Feeling empty after scrolling reels happens because your brain's pleasure-pain balance tips hard toward discomfort." }
+            }
+        ];
+
+        /**
+         * Complete 4 Pillars Data
+         */
+        const pillarsData = [
+            {
+                id: 'pillar1',
+                icon: '🧭',
+                shortTitle: { hinglish: '1. Rationality & Clarity', hi: '1. तार्किकता और स्पष्टता', en: '1. Rationality & Clarity' },
+                title: { hinglish: 'Pillar 1: Rationality, Goals & Empathy', hi: 'स्तंभ 1: तार्किकता, लक्ष्य और दृष्टिकोण', en: 'Pillar 1: Rationality, Goals & Empathy' },
+                desc: { hinglish: 'Saaf soch, apne burning questions ko pehchanna, aur doosre faiths/perspectives ko bina bias samajhna.', hi: 'स्पष्ट चिंतन, अपने मूल लक्ष्यों को पहचानना और अन्य आस्थाओं को बिना पूर्वाग्रह समझना।', en: 'Clear thinking, uncovering your burning questions, and understanding diverse faiths without bias.' },
+                topics: [
+                    {
+                        icon: '🔥',
+                        title: { hinglish: 'Burning Questions & Life Goals', hi: 'अपने मूल सवाल और लक्ष्य', en: 'Burning Questions & Life Goals' },
+                        summary: { hinglish: 'Bheed ke goals chhodkar yeh jaanna ki aap sach mein apni life se kya chahte hain.', hi: 'भीड़ के लक्ष्यों से हटकर यह पहचानना कि आप वास्तव में जीवन से क्या चाहते हैं।', en: 'Separating borrowed ambitions from what truly matters to you.' },
+                        detail: { hinglish: 'Aksar hum woh goals bhaagte hain jo doston ya rishtedaaron ne set kiye hain. Apna "Burning Question" likhne se dimaag ka shor kam hota hai aur aapko asli direction milti hai.', hi: 'अक्सर हम उन लक्ष्यों के पीछे भागते हैं जो समाज ने तय किए हैं। अपने मुख्य सवाल को कागज़ पर लिखने से स्पष्टता और सही दिशा मिलती है।', en: 'Most people chase goals inherited from peers or relatives. Naming your genuine burning question cuts through noise and clarifies your priorities.' },
+                        action: { hinglish: 'Aaj 5 minute shant baithkar 1 paper par likhein: "Agle 2 saal mein kaunsa 1 sawal solve karna meri life badal dega?"', hi: 'आज 5 मिनट शांत बैठकर लिखें: "अगले 2 वर्षों में कौन-सा एक सवाल हल करना मेरा जीवन बदल देगा?"', en: 'Spend 5 quiet minutes writing down the single question that, if solved in 2 years, would transform your life.' }
+                    },
+                    {
+                        icon: '🕊️',
+                        title: { hinglish: 'Other Faiths & Perspective-Taking', hi: 'अन्य आस्थाएँ और दृष्टिकोण', en: 'Other Faiths & Perspective-Taking' },
+                        summary: { hinglish: 'Doosre dharm, culture aur vicharon ko debate ke liye nahi, samajhne ke liye sunna.', hi: 'अन्य धर्मों और विचारों को बहस के लिए नहीं, बल्कि समझने के लिए सुनना।', en: 'Listening across faiths and cultures to understand, not to win arguments.' },
+                        detail: { hinglish: 'Rational hone ka matlab doosron ka mazaak udana nahi hota. Asli maturity tab aati hai jab aap kisi alag faith ya background wale insaan ka nazariya bina gussa hue samajh sakein (Steel-manning).', hi: 'तार्किक होने का अर्थ किसी की आस्था का उपहास करना नहीं है। सच्ची परिपक्वता तब है जब आप अलग पृष्ठभूमि के व्यक्ति का पक्ष शांति और सम्मान से समझ सकें।', en: 'Rationality is never arrogance. Real maturity shows when you can state another person’s faith or viewpoint fairly before sharing your own.' },
+                        action: { hinglish: 'Agli baar kisi alag vichar wale dost se baat ho, toh jawab dene se pehle kahein: "Pehle mujhe tera point samajhne de."', hi: 'अगली बार किसी भिन्न विचार वाले मित्र से बात हो, तो पहले कहें: "पहले मुझे आपका दृष्टिकोण समझने दीजिए।"', en: 'In your next disagreement, pause and summarize the other person’s viewpoint accurately before responding.' }
+                    },
+                    {
+                        icon: '🔍',
+                        title: { hinglish: 'Mental Models & Bias Check', hi: 'मेंटल मॉडल्स और पूर्वाग्रह', en: 'Mental Models & Bias Check' },
+                        summary: { hinglish: 'Confirmation bias aur emotional reactions se bachkar facts par faisle lena.', hi: 'पूर्वाग्रह और भावनात्मक प्रतिक्रियाओं से बचकर तथ्यों पर निर्णय लेना।', en: 'Spotting confirmation bias and making calmer, evidence-based choices.' },
+                        detail: { hinglish: 'Humara dimaag wahi saboot dhoondhta hai jo hum pehle se maante hain (Confirmation Bias). Ek rational insaan khud se poochta hai: "Kya saboot mujhe galat saabit kar sakta hai?"', hi: 'हमारा मस्तिष्क वही प्रमाण खोजता है जो हमारे पुराने विचारों से मेल खाएँ। तार्किक व्यक्ति खुद से पूछता है: "मैं कहाँ गलत हो सकता हूँ?"', en: 'Our brains naturally hunt for evidence that confirms what we already believe. A rational thinker asks: "What evidence would change my mind?"' },
+                        action: { hinglish: 'Kisi bhi viral news ko forward karne se pehle 10 second rukkar doosra reliable source check karein.', hi: 'किसी भी वायरल खबर को आगे भेजने से पहले 10 सेकंड रुककर विश्वसनीय स्रोत जाँचें।', en: 'Before forwarding any shocking news or claim, pause for 10 seconds and verify from an independent source.' }
+                    }
+                ]
+            },
+            {
+                id: 'pillar2',
+                icon: '⚛️',
+                shortTitle: { hinglish: '2. Science, Habits & Society', hi: '2. विज्ञान, आदतें और समाज', en: '2. Science, Habits & Society' },
+                title: { hinglish: 'Pillar 2: Habits, Mind, Politics & Family Health', hi: 'स्तंभ 2: आदतें, विज्ञान, राजनीति और पारिवारिक स्वास्थ्य', en: 'Pillar 2: Habits, Mind, Politics & Family Health' },
+                desc: { hinglish: 'Atomic Habits ki science, political awareness aur ghar par charcha, family health steps, addiction balance, aur stigma-free awareness.', hi: 'एटॉमिक हैबिट्स का विज्ञान, राजनीतिक जागरूकता, परिवार का स्वास्थ्य, लत का विज्ञान और स्वस्थ जागरूकता।', en: 'The science of Atomic Habits, political awareness at home, family health steps, addiction science, and stigma-free education.' },
+                topics: [
+                    {
+                        icon: '⚛️',
+                        isNew: true,
+                        title: { hinglish: 'Science of Atomic Habits', hi: 'एटॉमिक हैबिट्स का विज्ञान', en: 'Science of Atomic Habits' },
+                        summary: { hinglish: 'James Clear ke 4 laws — 1% daily improvement, habit stacking, aur environment design.', hi: 'रोज़ 1% सुधार, हैबिट स्टैकिंग और सही माहौल बनाकर अच्छी आदतें विकसित करना।', en: '1% daily compounding, identity-based habits, and designing your environment.' },
+                        detail: { hinglish: 'Atomic Habits sikhata hai ki achhi aadat motivation se nahi, 4 rules se banti hai: (1) Make it Obvious, (2) Make it Attractive, (3) Make it Easy (2-Minute Rule), aur (4) Make it Satisfying. Buri aadat chhodne ke liye bas uske raaste mein friction (mushkil) badha dein!', hi: 'एटॉमिक हैबिट्स सिखाती है कि अच्छी आदत 4 नियमों से बनती है: स्पष्ट बनाएँ, आकर्षक बनाएँ, आसान बनाएँ (2-मिनट नियम) और संतोषजनक बनाएँ। बुरी आदत छोड़ने के लिए उसे थोड़ा कठिन बना दें।', en: 'Atomic Habits shows lasting change comes from 4 laws: Make it Obvious, Attractive, Easy (the 2-Minute Rule), and Satisfying. To break bad habits, simply add friction to your environment.' },
+                        action: { hinglish: 'Aaj ek "Habit Stack" banayein: "Subah chai peene ke turant baad, main 2 page koi achhi kitaab padhunga."', hi: 'आज एक "हैबिट स्टैक" बनाएँ: "सुबह चाय के तुरंत बाद, मैं अच्छी किताब के 2 पन्ने पढ़ूँगा।"', en: 'Create one Habit Stack today: "Right after my morning chai, I will read 2 pages of a non-fiction book."' }
+                    },
+                    {
+                        icon: '🗳️',
+                        isNew: true,
+                        title: { hinglish: 'Political Awareness & Ghar Par Charcha', hi: 'राजनीतिक जागरूकता और घर पर संवाद', en: 'Political Awareness & Home Dialogue' },
+                        summary: { hinglish: 'Khud politically aware rehna aur ghar mein bina jhagde actively facts share karna.', hi: 'स्वयं जागरूक रहना और परिवार के साथ बिना बहस के तथ्यों व नीतियों पर चर्चा करना।', en: 'Staying civically informed and calmly discussing policies and facts with family.' },
+                        detail: { hinglish: 'Politics sirf TV debate nahi — aapki sadak, school, tax, aur hawa sab policies se judi hain. Ghar par chillaane ya kisi ko galat thehrane ke bajaay, pyaar se data, constitution ke rights, aur ground realities share karein.', hi: 'राजनीति केवल टीवी बहस नहीं — स्कूल, अस्पताल, टैक्स और पर्यावरण सब नीतियों से जुड़े हैं। घर पर विवाद करने के बजाय शांति से तथ्य, संविधान के अधिकार और ज़मीनी मुद्दे साझा करें।', en: 'Politics shapes your roads, schools, taxes, and air. Instead of heated arguments at home, share verified data, civic rights, and everyday policy impacts with curiosity and respect.' },
+                        action: { hinglish: 'Is hafte dinner table par kisi 1 local issue (jaise water, local school ya municipal budget) par shant discussion karein.', hi: 'इस सप्ताह परिवार के साथ किसी एक स्थानीय मुद्दे (जैसे पानी, स्कूल या स्वास्थ्य सुविधा) पर शांत चर्चा करें।', en: 'This week, start one calm dinner-table chat about a local civic issue (roads, schools, or healthcare) without naming parties.' }
+                    },
+                    {
+                        icon: '🥗',
+                        isNew: true,
+                        title: { hinglish: 'Family Health: Practical Steps', hi: 'पारिवारिक स्वास्थ्य: व्यावहारिक कदम', en: 'Family Health: Practical Steps' },
+                        summary: { hinglish: 'Maa-baap aur poore parivaar ko bimari se pehle healthy rakhne ke aasaan tareeke.', hi: 'माता-पिता और पूरे परिवार को स्वस्थ रखने के सरल और वैज्ञानिक कदम।', en: 'Proactive, simple steps to keep parents and the entire household thriving.' },
+                        detail: { hinglish: 'India mein zyada tar families tab doctor ke paas jaati hain jab bimari badh jaati hai. Family health ka rational tareeka hai: (1) Saal mein 1 baar preventive blood checkup (HbA1c, Lipid, Vitamin D/B12), (2) Kitchen mein protein & fiber badhana, (3) Refined oil/sugar kam karna, aur (4) Family walk.', hi: 'अधिकतर परिवार बीमारी बढ़ने पर डॉक्टर के पास जाते हैं। तार्किक तरीका है: (1) वार्षिक ब्लड टेस्ट (HbA1c, विटामिन D/B12), (2) भोजन में प्रोटीन व फाइबर बढ़ाना, (3) चीनी कम करना और (4) साथ में टहलना।', en: 'Preventive care beats cure: schedule annual blood panels for parents (HbA1c, Lipid, Vit D/B12), add protein & fiber to daily meals, cut excess sugar/oil, and make walking a family ritual.' },
+                        action: { hinglish: 'Aaj parents se poochhein ki unka last blood test kab hua tha, aur raat ke khane ke baad 15 min saath walk par jayein.', hi: 'आज माता-पिता से पूछें कि पिछली स्वास्थ्य जाँच कब हुई थी, और रात के खाने के बाद 15 मिनट साथ टहलें।', en: 'Check when your parents last had a preventive blood test, and invite them for a 15-minute post-dinner walk tonight.' }
+                    },
+                    {
+                        icon: '⚖️',
+                        title: { hinglish: 'Addiction & Pleasure-Pain Balance', hi: 'लत और सुख-दुख का संतुलन', en: 'Addiction & Pleasure-Pain Balance' },
+                        summary: { hinglish: 'Dopamine science ko samajhkar phone, gaming ya kisi bhi addiction se bahar nikalna.', hi: 'डोपामिन के विज्ञान को समझकर फोन या किसी भी लत पर नियंत्रण पाना।', en: 'Using dopamine neuroscience to reset addictions and regain natural joy.' },
+                        detail: { hinglish: 'Humare dimaag mein pleasure aur pain ek hi tarazu (see-saw) par kaam karte hain. Jab hum baar-baar instant pleasure (reels, junk food, nicotine) lete hain, dimaag balance karne ke liye pain/anxiety badha deta hai. Chhota dopamine reset dimaag ko phir se fresh bana deta hai.', hi: 'हमारे मस्तिष्क में सुख और दुख एक ही तराजू पर चलते हैं। बार-बार त्वरित आनंद (रील्स, जंक फूड) लेने से बेचैनी बढ़ती है। छोटा डिजिटल डिटॉक्स संतुलन लौटाता है।', en: 'Pleasure and pain share the same neural seesaw. Constant cheap hits (reels, junk food) tip the balance toward restlessness. Deliberate effort and brief detoxes restore genuine contentment.' },
+                        action: { hinglish: 'Subah uthne ke pehle 45 minute bina phone/social media ke bitayein aur farq mehsoos karein.', hi: 'सुबह उठने के पहले 45 मिनट बिना फोन के बिताएँ और मन की शांति महसूस करें।', en: 'Keep your first 45 minutes after waking completely screen-free for the next 3 days.' }
+                    },
+                    {
+                        icon: '🩺',
+                        title: { hinglish: 'Sex Education & Gender Sensitivity', hi: 'वैज्ञानिक यौन शिक्षा और लैंगिक संवेदनशीलता', en: 'Sex Education & Gender Sensitivity' },
+                        summary: { hinglish: 'Bina sharm aur stigma ke scientific knowledge, consent, aur barabari ka samman.', hi: 'बिना झिझक के वैज्ञानिक जानकारी, सहमति (Consent) और समानता का सम्मान।', en: 'Stigma-free scientific awareness, consent, and everyday gender empathy.' },
+                        detail: { hinglish: 'Sahi sex education na milne par log galat sources aur myths par bharosa kar lete hain. Biology, safe health, personal boundaries, aur gender sensitivity (har gender ko barabar darja aur empathy dena) ek healthy, safe samaj ki neev hai.', hi: 'सही वैज्ञानिक जानकारी न मिलने पर लोग भ्रम के शिकार हो जाते हैं। स्वास्थ्य, व्यक्तिगत सीमाओं और लैंगिक समानता की समझ एक सुरक्षित और संवेदनशील समाज की नींव है।', en: 'Silence creates myths. Evidence-based health education, clear understanding of consent, and genuine gender empathy build safer homes and healthier relationships.' },
+                        action: { hinglish: 'Ghar ke kaam aur decisions mein barabari ko normal banayein — aur sensitive topics par mature, respectful language use karein.', hi: 'घर के कामों और निर्णयों में समानता को सामान्य बनाएँ और संवेदनशील विषयों पर परिपक्व भाषा अपनाएँ।', en: 'Notice and challenge one subtle gender stereotype at home or among friends with kindness this week.' }
+                    }
+                ]
+            },
+            {
+                id: 'pillar3',
+                icon: '💰',
+                shortTitle: { hinglish: '3. Money & Life Games', hi: '3. धन और जीवन के खेल', en: '3. Money & Life Games' },
+                title: { hinglish: 'Pillar 3: Wealth, Games & Accountability', hi: 'स्तंभ 3: धन, खेल और जवाबदेही', en: 'Pillar 3: Wealth, Games & Accountability' },
+                desc: { hinglish: 'Status Game vs Money Game, Skin in the Game, aur shant zindagi ke liye smart saving habits.', hi: 'दिखावे का खेल बनाम धन की समझ, स्किन इन द गेम और समझदार बचत की आदतें।', en: 'Status Game vs. Money Game, Skin in the Game, and calm saving habits.' },
+                topics: [
+                    {
+                        icon: '🎭',
+                        title: { hinglish: 'Status Game vs. Money Game', hi: 'स्टेटस गेम बनाम मनी गेम', en: 'Status Game vs. Money Game' },
+                        summary: { hinglish: 'Dikhawa (zero-sum) chhodkar asli wealth aur freedom (positive-sum) banana.', hi: 'दिखावे की दौड़ छोड़कर वास्तविक समृद्धि और स्वतंत्रता चुनना।', en: 'Choosing quiet financial freedom over loud zero-sum status chasing.' },
+                        detail: { hinglish: 'Status Game mein aap tabhi jeette hain jab koi doosra neeche dikhe — isme kabhi shanti nahi milti. Money/Wealth Game mein aap skills, value, aur compounding se apna samay aur azadi kharidte hain.', hi: 'स्टेटस गेम में इंसान दूसरों को दिखाने के लिए तनाव मोल लेता है। वेल्थ गेम में आप कौशल और समझदारी से अपने परिवार की सुरक्षा और समय की आज़ादी बनाते हैं।', en: 'Status games are endless and zero-sum — someone has to lose for you to feel ahead. Wealth games build real skills, assets, and peace of mind for your family.' },
+                        action: { hinglish: 'Koi bhi mehangi cheez kharidne se pehle 48 ghante rukein aur poochhein: "Agar koi na dekhe, tab bhi kya main yeh lunga?"', hi: 'कोई भी महंगी चीज़ खरीदने से पहले 48 घंटे रुकें और पूछें: "यदि कोई न देखे, तो भी क्या मुझे यह चाहिए?"', en: 'Apply the 48-hour rule before big purchases: ask, "Would I still want this if nobody ever knew I owned it?"' }
+                    },
+                    {
+                        icon: '🎯',
+                        title: { hinglish: 'Skin in the Game', hi: 'स्किन इन द गेम (जवाबदेही)', en: 'Skin in the Game' },
+                        summary: { hinglish: 'Sirf unki salah maanein jo khud apne faislon ka nateeja bhugat-te hain.', hi: 'केवल उन्हीं की सलाह पर भरोसा करें जो स्वयं उसका परिणाम झेलते हैं।', en: 'Trust advisors who share the real risk, not armchair commentators.' },
+                        detail: { hinglish: 'Nassim Taleb ka yeh mental model sikhata hai ki free mein bada gyaan dene walon ka kuch nuksan nahi hota. Paisa, career ya health — hamesha dekhein ki salah dene wale ka khud "Skin in the Game" hai ya nahi.', hi: 'बिना जोखिम उठाए सलाह देना आसान है। निवेश, करियर या स्वास्थ्य में हमेशा देखें कि सलाह देने वाला स्वयं उस नियम को अपने जीवन में लागू करता है या नहीं।', en: 'Anyone can give loud advice when they bear zero downside. In money, career, and life, check whether the person advising you actually lives by their own advice.' },
+                        action: { hinglish: 'Agli baar koi "guaranteed tip" de, toh poochhein: "Aapne khud apna kitna paisa ya samay isme lagaya hai?"', hi: 'अगली बार कोई बड़ी टिप दे, तो पूछें: "आपने स्वयं इसमें कितना निवेश किया है?"', en: 'Next time someone gives you a hot financial tip, ask whether they have their own money invested in it.' }
+                    },
+                    {
+                        icon: '🏦',
+                        title: { hinglish: 'Smart Saving Habits & Basics', hi: 'बचत की समझदार आदतें', en: 'Smart Saving Habits & Basics' },
+                        summary: { hinglish: 'Income aate hi pehle save karna, emergency fund, aur compounding ka jaadu.', hi: 'आय आते ही पहले बचत, आपातकालीन निधि और चक्रवृद्धि की शक्ति।', en: 'Pay yourself first, build an emergency buffer, and respect compounding.' },
+                        detail: { hinglish: 'Ameer hone ke liye rocket science nahi, 3 basic habits kaafi hain: (1) 6 mahine ka Emergency Fund, (2) Term & Health Insurance (family security), aur (3) Salary/income aate hi fixed % auto-save/invest karna.', hi: 'आर्थिक शांति के 3 सरल आधार हैं: (1) 6 महीने का इमरजेंसी फंड, (2) परिवार का हेल्थ व टर्म इंश्योरेंस, और (3) आय आते ही नियमित बचत की आदत।', en: 'Financial calm rests on 3 fundamentals: a 6-month emergency fund, solid health & term protection for family, and automating savings the day income arrives.' },
+                        action: { hinglish: 'Apni income ka chahe 10% hi sahi, ek alag "Freedom Account" mein har mahine ki pehli tareekh ko transfer karein.', hi: 'अपनी आय का कम से कम 10% हर महीने की पहली तारीख को अलग बचत खाते में रखें।', en: 'Automate at least 10% of your income into a separate savings or index fund on the 1st of every month.' }
+                    }
+                ]
+            },
+            {
+                id: 'pillar4',
+                icon: '🏡',
+                shortTitle: { hinglish: '4. Rational Family & Kids', hi: '4. तार्किक परिवार और बच्चे', en: '4. Rational Family & Kids' },
+                title: { hinglish: 'Pillar 4: Rational Parenting & Family Culture', hi: 'स्तंभ 4: तार्किक पालन-पोषण और पारिवारिक संस्कृति', en: 'Pillar 4: Rational Parenting & Family Culture' },
+                desc: { hinglish: 'Future children ko bachpan se rational, curious aur emotionally strong banane ka roadmap.', hi: 'आने वाली पीढ़ी को बचपन से जिज्ञासु, वैज्ञानिक और भावनात्मक रूप से मजबूत बनाना।', en: 'Raising curious, scientific, and emotionally resilient children from early childhood.' },
+                topics: [
+                    {
+                        icon: '🌟',
+                        title: { hinglish: 'Bachon Mein "Kyun?" Ki Aadat', hi: 'बच्चों में "क्यों?" पूछने की आदत', en: 'Nurturing the "Why?" in Kids' },
+                        summary: { hinglish: '"Chup raho" ke bajaay "Chalo milkar pata lagate hain" kehne ka culture.', hi: '"चुप रहो" के बजाय "चलो मिलकर खोजते हैं" की संस्कृति बनाना।', en: 'Replacing "Because I said so" with "Let’s find out together."' },
+                        detail: { hinglish: 'Har bacha paidaishi scientist hota hai — woh roz 100 sawal poochta hai. Jab hum dar ya gusse se unhe chup kara dete hain, unki curiosity mar jaati hai. Agar jawab na pata ho, toh saath mein experiment ya research karein!', hi: 'हर बच्चा जन्मजात वैज्ञानिक होता है। जब हम उनके सवालों को टाल देते हैं, तो उनकी जिज्ञासा कम हो जाती है। उत्तर न पता हो तो साथ मिलकर खोजें।', en: 'Every child is born a scientist. Silencing their questions kills curiosity; investigating answers together teaches them how to think, not just what to memorize.' },
+                        action: { hinglish: 'Ghar ke kisi bhi chhote bache ke agle "Kyun?" sawal ko pyaar se sun kar uske saath simple experiment ya search karein.', hi: 'घर के किसी बच्चे के अगले "क्यों?" सवाल पर उसके साथ मिलकर सही उत्तर खोजें।', en: 'Next time a child asks "Why?", resist rushing — explore the answer together for 3 joyful minutes.' }
+                    },
+                    {
+                        icon: '🫶',
+                        title: { hinglish: 'Ghar Ka Safe Baithak Mahol', hi: 'घर में सुरक्षित संवाद का माहौल', en: 'A Safe Family Conversation Culture' },
+                        summary: { hinglish: 'Aisa ghar jahan galti hone par dar nahi, balki seekhne aur baat karne ka bharosa ho.', hi: 'ऐसा परिवार जहाँ गलती होने पर डर नहीं, बल्कि खुलकर बात करने का भरोसा हो।', en: 'Building a home where mistakes invite honesty rather than fear or secrecy.' },
+                        detail: { hinglish: 'Jab ghar mein chhoti galtiyon par daant aur shame milti hai, toh bache aur bade jhooth bolna seekh jaate hain. Warm aur rational ghar mein pehle samasya samjhi jaati hai, phir saath milkar solution nikala jata hai.', hi: 'जब छोटी गलतियों पर अत्यधिक डांट मिलती है, तो लोग बातें छिपाने लगते हैं। स्वस्थ परिवार में पहले बात सुनी जाती है, फिर मिलकर समाधान निकाला जाता है।', en: 'Harsh shaming teaches secrecy. In a warm, rational home, people feel safe sharing struggles early — before small issues turn into crises.' },
+                        action: { hinglish: 'Hafte mein ek baar "Phone-Free Chai Baithak" rakhein jahan ghar ka har member apni hafte ki 1 achhi aur 1 mushkil baat bataye.', hi: 'सप्ताह में एक बार "फोन-फ्री परिवार बैठक" रखें जहाँ सब अपनी एक अच्छी और एक कठिन बात साझा करें।', en: 'Host one weekly phone-free chai time where everyone shares one win and one challenge from their week.' }
+                    },
+                    {
+                        icon: '🔭',
+                        title: { hinglish: 'Scientific Temper Bachpan Se', hi: 'बचपन से वैज्ञानिक दृष्टिकोण', en: 'Scientific Temper From Day One' },
+                        summary: { hinglish: 'Andhvishwas ke bajaay nature, space, logic aur kahaniyon se curiosity jagana.', hi: 'अंधविश्वास के बजाय प्रकृति, विज्ञान और तर्क के प्रति प्रेम जगाना।', en: 'Sparking wonder in nature, astronomy, and cause-and-effect over superstition.' },
+                        detail: { hinglish: 'Raat ko taare dekhna, kitchen mein paani ubalte hue science samjhana, ya poudhe ugana — yeh chhote pal bachon ko bina kisi lecture ke lifelong rational aur compassionate insaan banate hain.', hi: 'रात में तारे देखना, रसोई में विज्ञान समझना और पौधे उगाना — ये छोटे अनुभव बच्चों को स्वाभाविक रूप से तार्किक और संवेदनशील बनाते हैं।', en: 'Stargazing on the terrace, observing kitchen chemistry, or planting seeds together quietly builds lifelong scientific temper without a single boring lecture.' },
+                        action: { hinglish: 'Agle weekend ghar ke kisi chhote member ke saath ek science documentary ya simple kitchen experiment karein.', hi: 'अगले सप्ताहांत बच्चों के साथ कोई रोचक विज्ञान प्रयोग या डॉक्यूमेंट्री देखें।', en: 'Watch a short space/nature documentary or do a fun kitchen experiment with younger family members this weekend.' }
+                    }
+                ]
+            }
+        ];
+
+        /**
+         * Curated Starter Daily Thoughts
+         */
+        const seedThoughts = [
+            {
+                id: 'seed-1',
+                isFromSheet: false,
+                emoji: '⚛️',
+                tag: 'Atomic Habits',
+                date: { hinglish: 'Featured Note', hi: 'विशेष नोट', en: 'Featured Note' },
+                title: {
+                    hinglish: 'Willpower par bharosa mat karo, apna kamra set karo.',
+                    hi: 'इच्छाशक्ति पर नहीं, अपने माहौल पर काम करें।',
+                    en: "Don't rely on willpower — redesign your room."
+                },
+                body: {
+                    hinglish: 'Pichle mahine se maine sone se pehle phone bahar charge par lagana shuru kiya aur takiye ke paas ek kitaab rakhi. Bina kisi zor-zabardasti ke 2 kitaabein khatam ho gayi!',
+                    hi: 'पिछले महीने से मैंने फोन दूसरे कमरे में चार्ज करना शुरू किया और पास में एक किताब रखी। बिना किसी संघर्ष के 2 किताबें पूरी हो गईं!',
+                    en: 'Last month I started charging my phone outside my bedroom and placed a book on my nightstand. Without fighting myself, I finished two full books!'
+                },
+                likes: 24
+            },
+            {
+                id: 'seed-2',
+                isFromSheet: false,
+                emoji: '🗳️',
+                tag: 'Political Awareness',
+                date: { hinglish: 'Featured Note', hi: 'विशेष नोट', en: 'Featured Note' },
+                title: {
+                    hinglish: 'Ghar par politics par baat karne ka sabse shant tareeka.',
+                    hi: 'घर में राजनीति पर शांत बातचीत का तरीका।',
+                    en: 'The calmest way to talk politics at home.'
+                },
+                body: {
+                    hinglish: 'Kisi leader par ladne ke bajaay maine papa se poocha — "Humare shahar ke sarkari hospital aur school pichle 5 saal mein kitne behtar hue?" Pehli baar bina gussa hue 40 min solid baat hui.',
+                    hi: 'किसी नेता पर बहस करने के बजाय मैंने पिताजी से पूछा — "हमारे शहर के स्कूल और अस्पताल कितने बेहतर हुए?" पहली बार बिना तनाव के 40 मिनट सार्थक चर्चा हुई।',
+                    en: 'Instead of arguing about leaders, I asked my dad: "How have our local schools and hospitals improved in 5 years?" For the first time, we had a calm 40-minute chat.'
+                },
+                likes: 31
+            },
+            {
+                id: 'seed-3',
+                isFromSheet: false,
+                emoji: '🥗',
+                tag: 'Family Health',
+                date: { hinglish: 'Featured Note', hi: 'विशेष नोट', en: 'Featured Note' },
+                title: {
+                    hinglish: 'Parents ke liye sabse bada gift: Annual Blood Test + Evening Walk.',
+                    hi: 'माता-पिता के लिए सबसे बड़ा उपहार: वार्षिक जाँच और शाम की सैर।',
+                    en: 'The best gift for parents: Preventive Checkups + Evening Walks.'
+                },
+                body: {
+                    hinglish: 'Hum aksar mehenge gifts dete hain, par Vitamin B12, D3 aur HbA1c test karwane se chhupi hui thakaan aur sugar time par pakad mein aa jati hai. Is hafte zaroor check karein!',
+                    hi: 'हम अक्सर महंगे उपहार देते हैं, पर विटामिन B12, D3 और शुगर की समय पर जाँच से कई बड़ी बीमारियाँ शुरू होने से पहले ही रुक सकती हैं।',
+                    en: 'We often buy fancy gifts, yet a simple Vitamin B12, D3, and HbA1c test catches hidden fatigue and blood sugar issues years early. Check this week!'
+                },
+                likes: 42
+            }
+        ];
+
+        /**
+         * Starter Q&A Conversations (Shown below Victor's live Sheet Q&As so chat always looks welcoming)
+         */
+        const starterQaConversations = [
+            {
+                id: 'starter-qa-1',
+                isLive: false,
+                name: 'Aarav',
+                date: { hinglish: 'Baithak Chat', hi: 'बैठक संवाद', en: 'Baithak Chat' },
+                question: {
+                    hinglish: 'Victor bhai, jab ghar par koi bina verify kiye WhatsApp forward par bharosa kar leta hai, toh bina unhe hurt kiye sahi baat kaise batayein?',
+                    hi: 'Victor जी, जब घर में कोई बिना जाँचे व्हाट्सएप संदेश पर विश्वास कर लेता है, तो बिना उन्हें आहत किए सही बात कैसे बताएँ?',
+                    en: 'Victor, when someone at home trusts an unverified WhatsApp forward, how do we share the facts without hurting their feelings?'
+                },
+                answer: {
+                    hinglish: 'Bahut achha sawaal hai Aarav! Kabhi seedha "Yeh fake hai" mat kaho — isse samne wala defensive ho jata hai. Pehle kaho: "Interesting baat hai, chalo iska asli source saath mein dekhte hain." Jab hum saath milkar check karte hain toh izzat bhi bani rehti hai aur sach bhi samne aa jata hai.',
+                    hi: 'बहुत अच्छा सवाल है आरव! कभी सीधे "यह झूठ है" न कहें — इससे सामने वाला रक्षात्मक हो जाता है। पहले कहें: "रोचक बात है, आइए इसका मूल स्रोत साथ में देखते हैं।" इससे सम्मान भी बना रहता है और तथ्य भी सामने आ जाते हैं।',
+                    en: 'Great question, Aarav! Avoid saying "That’s fake" outright — it makes people defensive. Instead say, "That’s interesting, let’s look up the original source together." Checking together keeps respect intact while letting facts speak.'
+                }
+            },
+            {
+                id: 'starter-qa-2',
+                isLive: false,
+                name: 'Anonymous',
+                date: { hinglish: 'Baithak Chat', hi: 'बैठक संवाद', en: 'Baithak Chat' },
+                question: {
+                    hinglish: 'Raat ko 1-2 baje tak phone scroll karne ki aadat lag gayi hai. Subah uthkar bura lagta hai par phir wahi hota hai — kya karun?',
+                    hi: 'रात 1-2 बजे तक फोन स्क्रॉल करने की आदत लग गई है। सुबह पछतावा होता है पर फिर वही होता है — क्या करूँ?',
+                    en: 'I keep scrolling my phone until 2 AM every night. I regret it every morning yet repeat it — how do I break this?'
+                },
+                answer: {
+                    hinglish: 'Willpower se phone nahi chhootega — raat ko dimaag thaka hota hai! Sirf 1 environment change karo: aaj raat phone charger apne bistar se door (doosre kone ya kamre mein) lagao, aur sone ke liye ₹200 ki alag alarm clock use karo. 5 din mein neend aur subah ki energy dono badal jayengi!',
+                    hi: 'इच्छाशक्ति से फोन नहीं छूटेगा — रात में मन थका होता है। केवल एक माहौल बदलें: आज रात फोन चार्जर बिस्तर से दूर रखें और अलार्म के लिए अलग घड़ी उपयोग करें। 5 दिनों में नींद और सुबह की ऊर्जा बदल जाएगी!',
+                    en: 'Don’t fight a tired brain with willpower! Change one thing in your environment tonight: move your phone charger across the room (or outside the bedroom) and use a basic alarm clock. Within 5 nights, your sleep and mornings will transform.'
+                }
+            }
+        ];
+
+        /**
+         * Interactive Reflection Lab: Quiz Questions
+         */
+        const quizData = [
+            {
+                q: { hinglish: '1. Jab aap koi nayi achhi aadat (jaise roz padhna ya walk) shuru karte hain, toh aap kya karte hain?', hi: '1. जब आप कोई नई अच्छी आदत शुरू करते हैं, तो क्या करते हैं?', en: '1. When starting a new good habit (reading or walking), what is your approach?' },
+                options: [
+                    { score: 3, text: { hinglish: 'Chhote 2-minute step se shuru karta hoon aur environment aasaan banata hoon (Atomic Habits).', hi: 'छोटे 2-मिनट के कदम से शुरू करता हूँ और माहौल आसान बनाता हूँ।', en: 'Start with a tiny 2-minute step and design my environment (Atomic Habits).' } },
+                    { score: 1, text: { hinglish: 'Josh mein pehle hi din 2 ghante ka target rakh leta hoon, phir 3 din baad ruk jata hoon.', hi: 'जोश में पहले ही दिन बड़ा लक्ष्य रख लेता हूँ, फिर कुछ दिन में छूट जाता है।', en: 'Set a massive 2-hour goal on Day 1 on pure motivation, then burn out.' } }
+                ]
+            },
+            {
+                q: { hinglish: '2. Family WhatsApp group mein koi shock karne wala political ya health forward aata hai, toh aapka reaction?', hi: '2. परिवार के ग्रुप में कोई चौंकाने वाला राजनीतिक या स्वास्थ्य संदेश आने पर आप क्या करते हैं?', en: '2. When a dramatic political or health forward lands in your family chat, how do you react?' },
+                options: [
+                    { score: 3, text: { hinglish: 'Pehle fact-check karta hoon, phir pyaar aur respect se sahi jaankari share karta hoon.', hi: 'पहले तथ्य की जाँच करता हूँ, फिर विनम्रता से सही जानकारी साझा करता हूँ।', en: 'Fact-check first, then share the verified perspective kindly and respectfully.' } },
+                    { score: 1, text: { hinglish: 'Ya toh bina check kiye maan leta hoon, ya gusse mein ladai kar leta hoon.', hi: 'या तो बिना जाँचे मान लेता हूँ, या गुस्से में बहस कर लेता हूँ।', en: 'Either believe it immediately, or start an angry argument.' } }
+                ]
+            },
+            {
+                q: { hinglish: '3. Doston ne naya mehenga phone/gaadi EMI par le liya hai — aap kya sochte hain?', hi: '3. दोस्तों ने ईएमआई पर महँगा फोन/गाड़ी ले ली — आप क्या सोचते हैं?', en: '3. Friends just bought an expensive gadget/car on EMI — what goes through your mind?' },
+                options: [
+                    { score: 3, text: { hinglish: 'Apni zaroorat aur saving goals dekhta hoon — Status Game se door rehta hoon.', hi: 'अपनी ज़रूरत और बचत के लक्ष्य देखता हूँ — दिखावे से दूर रहता हूँ।', en: 'Stick to my needs and savings plan — skip the Status Game.' } },
+                    { score: 1, text: { hinglish: 'Lagta hai mujhe bhi upgrade karna chahiye warna peeche reh jaunga.', hi: 'लगता है मुझे भी लेना चाहिए वरना पीछे रह जाऊँगा।', en: 'Feel pressured to upgrade immediately so I do not fall behind.' } }
+                ]
+            },
+            {
+                q: { hinglish: '4. Koi alag faith ya culture ka insaan aapse alag vichar rakhta hai, tab?', hi: '4. जब किसी अन्य आस्था या पृष्ठभूमि के व्यक्ति का विचार आपसे अलग हो?', en: '4. When someone from a different faith or background disagrees with you?' },
+                options: [
+                    { score: 3, text: { hinglish: 'Curiosity se unka nazariya samajhta hoon — bina unhe neeche dikhaye.', hi: 'जिज्ञासा और सम्मान से उनका दृष्टिकोण समझने का प्रयास करता हूँ।', en: 'Listen with genuine curiosity to understand their perspective respectfully.' } },
+                    { score: 1, text: { hinglish: 'Turant apni baat sahi saabit karne ki koshish karta hoon.', hi: 'तुरंत अपनी बात को ही सही साबित करने में लग जाता हूँ।', en: 'Rush to prove my point right and win the debate.' } }
+                ]
+            }
+        ];
+
+        /**
+         * Burning Question Areas & Community Interests
+         */
+        const bqAreasData = [
+            { hinglish: '⚛️ Habits & Focus', hi: '⚛️ आदतें और फोकस', en: '⚛️ Habits & Focus' },
+            { hinglish: '🥗 Family Health', hi: '🥗 पारिवारिक स्वास्थ्य', en: '🥗 Family Health' },
+            { hinglish: '🗳️ Civic Awareness', hi: '🗳️ नागरिक जागरूकता', en: '🗳️ Civic Awareness' },
+            { hinglish: '💰 Money & Career', hi: '💰 धन और करियर', en: '💰 Money & Career' },
+            { hinglish: '🏡 Future Parenting', hi: '🏡 तार्किक पालन-पोषण', en: '🏡 Future Parenting' }
+        ];
+
+        const interestOptions = [
+            { hinglish: '⚛️ Atomic Habits', hi: '⚛️ एटॉमिक हैबिट्स', en: '⚛️ Atomic Habits' },
+            { hinglish: '🗳️ Political Awareness', hi: '🗳️ राजनीतिक जागरूकता', en: '🗳️ Political Awareness' },
+            { hinglish: '🥗 Family Health', hi: '🥗 पारिवारिक स्वास्थ्य', en: '🥗 Family Health' },
+            { hinglish: '🧠 Rationality & Science', hi: '🧠 तार्किकता और विज्ञान', en: '🧠 Rationality & Science' },
+            { hinglish: '💰 Wealth & Savings', hi: '💰 धन और बचत', en: '💰 Wealth & Savings' },
+            { hinglish: '🩺 Sex Ed & Gender', hi: '🩺 यौन शिक्षा और समानता', en: '🩺 Sex Ed & Gender' },
+            { hinglish: '🏡 Rational Parenting', hi: '🏡 तार्किक पालन-पोषण', en: '🏡 Rational Parenting' }
+        ];
+
+        /**
+         * Utility: HTML Escaping & Toast Notification
+         */
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function showToast(message, tone = 'sage') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+
+            const toast = document.createElement('div');
+            const bg = tone === 'terracotta'
+                ? 'bg-terracotta-600 text-white border-terracotta-700'
+                : 'bg-espresso-900 text-cream-50 border-marigold-400/40';
+
+            toast.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-warm-lg text-xs sm:text-sm font-semibold fade-in ${bg}`;
+            toast.textContent = message;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(8px)';
+                toast.style.transition = 'all 0.28s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 3400);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+
+        /**
+         * Local Persistence for Likes & Pending User Questions Preview
+         */
+        function loadSavedLikes() {
+            try {
+                const raw = localStorage.getItem('nsl_liked_ids');
+                if (raw) {
+                    const arr = JSON.parse(raw);
+                    if (Array.isArray(arr)) likedThoughtIds = new Set(arr);
+                }
+            } catch (e) {}
+        }
+
+        function saveLikes() {
+            try {
+                localStorage.setItem('nsl_liked_ids', JSON.stringify(Array.from(likedThoughtIds)));
+            } catch (e) {}
+        }
+
+        function loadPendingQuestions() {
+            try {
+                const raw = localStorage.getItem('nsl_pending_qa');
+                if (raw) {
+                    const arr = JSON.parse(raw);
+                    if (Array.isArray(arr)) pendingLocalQuestions = arr.slice(0, 5);
+                }
+            } catch (e) {}
+        }
+
+        function savePendingQuestions() {
+            try {
+                localStorage.setItem('nsl_pending_qa', JSON.stringify(pendingLocalQuestions.slice(0, 5)));
+            } catch (e) {}
+        }
+
+        /**
+         * Shared Google Sheets Gviz Helper (Fetch + JSONP Fallback)
+         */
+        function getCellText(rowCells, idx) {
+            if (!rowCells || !rowCells[idx]) return '';
+            const cell = rowCells[idx];
+            if (cell.f !== undefined && cell.f !== null && String(cell.f).trim() !== '') {
+                return String(cell.f).trim();
+            }
+            if (cell.v !== undefined && cell.v !== null) {
+                return String(cell.v).trim();
+            }
+            return '';
+        }
+
+        function fetchGvizViaJSONP(sheetId, sheetName = '') {
+            return new Promise((resolve, reject) => {
+                const cbName = '__nslSheetCb_' + Date.now() + '_' + Math.floor(Math.random() * 10000);
+                const script = document.createElement('script');
+                const timer = setTimeout(() => {
+                    cleanup();
+                    reject(new Error('JSONP timeout'));
+                }, 9000);
+
+                function cleanup() {
+                    clearTimeout(timer);
+                    try { delete window[cbName]; } catch (e) { window[cbName] = undefined; }
+                    if (script.parentNode) script.parentNode.removeChild(script);
+                }
+
+                window[cbName] = function (data) {
+                    cleanup();
+                    if (data && data.table) resolve(data.table);
+                    else reject(new Error('Invalid JSONP payload'));
+                };
+
+                script.onerror = function () {
+                    cleanup();
+                    reject(new Error('JSONP script error'));
+                };
+
+                const sheetParam = sheetName ? `sheet=${encodeURIComponent(sheetName)}&` : '';
+                script.src = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?${sheetParam}headers=1&tqx=out:json;responseHandler:${cbName}&_=${Date.now()}`;
+                document.head.appendChild(script);
+            });
+        }
+
+        async function fetchSheetTable(sheetId, sheetName = '') {
+            const sheetParam = sheetName ? `sheet=${encodeURIComponent(sheetName)}&` : '';
+            try {
+                const url = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?${sheetParam}headers=1&tqx=out:json&_=${Date.now()}`;
+                const res = await fetch(url, { cache: 'no-store' });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const text = await res.text();
+                const match = text.match(/setResponse\(([\s\S]*)\);?\s*$/);
+                if (!match) throw new Error('Unexpected response format');
+                const json = JSON.parse(match[1]);
+                if (json.status === 'error') throw new Error('Sheet access error');
+                return json.table;
+            } catch (fetchErr) {
+                return await fetchGvizViaJSONP(sheetId, sheetName);
+            }
+        }
+
+        /**
+         * 18 Starting Curiosity Questions Renderer & Handler
+         */
+        function renderCuriosityFilters() {
+            const el = document.getElementById('curiosity-filters');
+            if (!el) return;
+
+            el.innerHTML = curiosityFilterDefs.map(f => {
+                const active = activeCuriosityFilter === f.id;
+                return `
+                    <button type="button" onclick="setCuriosityFilter('${f.id}')"
+                        class="btn-tactile px-3.5 sm:px-4 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
+                            active
+                                ? 'bg-espresso-900 text-cream-50 border-espresso-900 shadow-sm'
+                                : 'bg-cream-50 text-espresso-800 border-cream-200 hover:bg-cream-100'
+                        }">
+                        ${f.label[currentLang]}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setCuriosityFilter(filterId) {
+            activeCuriosityFilter = filterId;
+            renderCuriosityFilters();
+            renderCuriosityQuestions();
+            trackEvent('question_filter', { filter_id: filterId, language: currentLang });
+        }
+
+        function renderCuriosityQuestions() {
+            const grid = document.getElementById('curiosity-grid');
+            if (!grid) return;
+            const dict = i18n[currentLang];
+
+            const filtered = activeCuriosityFilter === 'all'
+                ? curiosityQuestionsData
+                : curiosityQuestionsData.filter(item => item.cat === activeCuriosityFilter);
+
+            grid.innerHTML = filtered.map(item => `
+                <button type="button" onclick="handleCuriosityClick(${item.num})"
+                    class="card-lift btn-tactile group text-left bg-cream-50/75 hover:bg-white rounded-2xl p-4 sm:p-5 border border-cream-200 hover:border-terracotta-500/50 shadow-sm hover:shadow-warm flex items-start gap-3.5 cursor-pointer fade-in">
+                    <div class="w-9 h-9 rounded-xl bg-white border border-cream-200 group-hover:bg-terracotta-50 group-hover:border-terracotta-100 flex items-center justify-center text-sm font-extrabold text-terracotta-700 shrink-0 shadow-xs">
+                        ${item.num}
+                    </div>
+                    <div class="flex-1 min-w-0 space-y-1.5">
+                        <p class="font-semibold text-sm sm:text-[15px] text-espresso-900 leading-snug group-hover:text-terracotta-700 transition-colors">
+                            <span class="mr-1">${item.icon}</span>${item.q[currentLang]}
+                        </p>
+                        <div class="text-[11px] font-extrabold text-sage-700 group-hover:text-terracotta-600 transition-colors">
+                            ${dict.curiosity_read_ans}
+                        </div>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function handleCuriosityClick(num) {
+            const item = curiosityQuestionsData.find(q => q.num === num);
+            if (!item) return;
+
+            trackEvent('question_click', {
+                question_number: item.num,
+                question_category: item.cat,
+                language: currentLang
+            });
+
+            if (item.action.type === 'modal') {
+                selectPillar(item.action.pillarId, false);
+                openTopicModal(item.action.pillarId, item.action.topicIdx);
+            } else if (item.action.type === 'scroll') {
+                const target = document.querySelector(item.action.target);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        /**
+         * Daily Thoughts Google Sheet Loader
+         */
+        function parseGvizTable(table) {
+            if (!table || !Array.isArray(table.rows)) return [];
+            const parsed = [];
+
+            table.rows.forEach((row, index) => {
+                const c = row?.c || [];
+                const colDate = getCellText(c, 0);
+                const colEmoji = getCellText(c, 1);
+                const colTopic = getCellText(c, 2);
+                const tHinglish = getCellText(c, 3);
+                const bHinglish = getCellText(c, 4);
+                const tHindi = getCellText(c, 5);
+                const bHindi = getCellText(c, 6);
+                const tEnglish = getCellText(c, 7);
+                const bEnglish = getCellText(c, 8);
+
+                if (
+                    colDate.toLowerCase() === 'date' &&
+                    (tHinglish.toLowerCase().includes('title') || colTopic.toLowerCase() === 'topic')
+                ) {
+                    return;
+                }
+
+                const primaryTitle = tHinglish || tHindi || tEnglish;
+                const primaryBody = bHinglish || bHindi || bEnglish;
+                if (!primaryTitle && !primaryBody) return;
+
+                const hasDevanagariPrimary = !tHinglish && Boolean(tHindi || bHindi);
+                const primaryLang = tHinglish || bHinglish
+                    ? 'hinglish'
+                    : (hasDevanagariPrimary ? 'hi' : 'en');
+
+                parsed.push({
+                    id: `sheet-${index + 2}-${(primaryTitle || '').slice(0, 14).replace(/\W+/g, '')}`,
+                    isFromSheet: true,
+                    emoji: colEmoji || '☕',
+                    tag: colTopic || 'Daily Thought',
+                    date: {
+                        hinglish: colDate || 'Latest',
+                        hi: colDate || 'नवीनतम',
+                        en: colDate || 'Latest'
+                    },
+                    title: {
+                        hinglish: tHinglish || primaryTitle,
+                        hi: tHindi || primaryTitle,
+                        en: tEnglish || primaryTitle
+                    },
+                    body: {
+                        hinglish: bHinglish || primaryBody,
+                        hi: bHindi || primaryBody,
+                        en: bEnglish || primaryBody
+                    },
+                    missingLangs: {
+                        hinglish: !(tHinglish || bHinglish),
+                        hi: !(tHindi || bHindi),
+                        en: !(tEnglish || bEnglish)
+                    },
+                    primaryLang: primaryLang,
+                    likes: 1
+                });
+            });
+
+            return parsed.reverse();
+        }
+
+        async function fetchGoogleSheetThoughts(userTriggered = false) {
+            const refreshIcon = document.getElementById('refresh-thoughts-icon');
+            if (refreshIcon) refreshIcon.classList.add('animate-spin');
+            sheetStatus = 'loading';
+            updateSheetStatusBadge();
+
+            try {
+                const table = await fetchSheetTable(GOOGLE_SHEET_ID);
+                const loaded = parseGvizTable(table);
+                sheetPosts = loaded;
+
+                if (loaded.length > 0) {
+                    sheetStatus = 'live';
+                    if (userTriggered) showToast(i18n[currentLang].toast_sheet_refreshed, 'sage');
+                    renderDailyThoughts();
+                    autoTranslateMissingSheetPosts();
+                } else {
+                    sheetStatus = 'empty';
+                    if (userTriggered) showToast(i18n[currentLang].toast_sheet_empty, 'sage');
+                    renderDailyThoughts();
+                }
+            } catch (err) {
+                console.warn('Google Sheet sync fallback:', err);
+                sheetStatus = 'fallback';
+                if (userTriggered) showToast(i18n[currentLang].toast_sheet_error, 'terracotta');
+                renderDailyThoughts();
+            } finally {
+                if (refreshIcon) refreshIcon.classList.remove('animate-spin');
+                updateSheetStatusBadge();
+            }
+        }
+
+        function updateSheetStatusBadge() {
+            const badge = document.getElementById('sheet-sync-badge');
+            if (!badge) return;
+            const dict = i18n[currentLang];
+
+            if (sheetStatus === 'loading') {
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-marigold-400 animate-pulse"></span><span>${dict.sheet_loading}</span>`;
+            } else if (sheetStatus === 'live') {
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-sage-600"></span><span class="text-sage-800">${dict.sheet_live} (${sheetPosts.length})</span>`;
+            } else {
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-terracotta-500"></span><span>${dict.sheet_curated}</span>`;
+            }
+        }
+
+        /**
+         * Live Public Q&A Chat Logic (Google Form Submit + Sheet Tab 'Form Responses 1' Fetch)
+         */
+        function formatQaTimestamp(rawTs) {
+            if (!rawTs) return 'Recent';
+            const parts = rawTs.split(' ');
+            return parts[0] || rawTs;
+        }
+
+        function parseQaTable(table) {
+            if (!table || !Array.isArray(table.rows)) return [];
+            const items = [];
+
+            table.rows.forEach((row, index) => {
+                const c = row?.c || [];
+                const colTime = getCellText(c, 0);
+                const colName = getCellText(c, 1);
+                const colQuestion = getCellText(c, 2);
+                const colAnswer = getCellText(c, 3);
+                const colStatus = getCellText(c, 4).toLowerCase();
+
+                if (
+                    colTime.toLowerCase() === 'timestamp' ||
+                    (colName.toLowerCase().includes('naam') && colQuestion.toLowerCase().includes('sawaal'))
+                ) {
+                    return;
+                }
+
+                // Spam protection: only show publicly once Victor writes an Answer in Column D
+                if (!colQuestion || !colAnswer || colStatus === 'hide' || colStatus === 'hidden') {
+                    return;
+                }
+
+                items.push({
+                    id: `live-qa-${index + 2}`,
+                    isLive: true,
+                    name: colName || 'Anonymous',
+                    date: formatQaTimestamp(colTime),
+                    question: colQuestion,
+                    answer: colAnswer
+                });
+            });
+
+            return items.reverse();
+        }
+
+        async function fetchQaConversations(userTriggered = false) {
+            const icon = document.getElementById('refresh-qa-icon');
+            if (icon) icon.classList.add('animate-spin');
+            qaStatus = 'loading';
+            updateQaStatusBadge();
+
+            try {
+                const table = await fetchSheetTable(GOOGLE_SHEET_ID, QA_SHEET_TAB);
+                const loaded = parseQaTable(table);
+                qaConversations = loaded;
+
+                if (loaded.length > 0 && pendingLocalQuestions.length > 0) {
+                    const answeredTexts = new Set(loaded.map(x => x.question.trim().toLowerCase()));
+                    pendingLocalQuestions = pendingLocalQuestions.filter(
+                        p => !answeredTexts.has((p.question || '').trim().toLowerCase())
+                    );
+                    savePendingQuestions();
+                }
+
+                if (loaded.length > 0) {
+                    qaStatus = 'live';
+                    if (userTriggered) showToast(i18n[currentLang].qa_toast_refreshed, 'sage');
+                } else {
+                    qaStatus = 'ready';
+                    if (userTriggered) showToast(i18n[currentLang].qa_toast_empty, 'sage');
+                }
+            } catch (err) {
+                console.warn('Q&A sheet sync info:', err);
+                qaStatus = 'ready';
+                if (userTriggered) showToast(i18n[currentLang].qa_toast_empty, 'sage');
+            } finally {
+                if (icon) icon.classList.remove('animate-spin');
+                updateQaStatusBadge();
+                renderQaSection();
+            }
+        }
+
+        function updateQaStatusBadge() {
+            const badge = document.getElementById('qa-sync-badge');
+            if (!badge) return;
+            const dict = i18n[currentLang];
+
+            if (qaStatus === 'loading') {
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-marigold-400 animate-pulse"></span><span>${dict.qa_loading}</span>`;
+            } else if (qaStatus === 'live') {
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-sage-600"></span><span class="text-sage-800">${dict.qa_live} (${qaConversations.length})</span>`;
+            } else {
+                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-terracotta-500"></span><span>${dict.qa_ready}</span>`;
+            }
+        }
+
+        function renderQaSection() {
+            const pendingEl = document.getElementById('qa-pending-preview');
+            const streamEl = document.getElementById('qa-chat-stream');
+            const dict = i18n[currentLang];
+
+            if (pendingEl) {
+                if (pendingLocalQuestions.length > 0) {
+                    pendingEl.classList.remove('hidden');
+                    pendingEl.innerHTML = pendingLocalQuestions.map(p => `
+                        <div class="bg-marigold-100/55 border border-marigold-400/40 rounded-3xl p-5 space-y-2 fade-in">
+                            <div class="flex items-center justify-between gap-2 flex-wrap">
+                                <span class="text-[11px] font-extrabold text-espresso-900">${dict.qa_pending_badge}</span>
+                                <span class="text-[11px] font-semibold text-espresso-700">${escapeHtml(p.date)}</span>
+                            </div>
+                            <p class="text-sm font-medium text-espresso-900 whitespace-pre-line">
+                                <strong class="text-terracotta-700">${escapeHtml(p.name)}:</strong> ${escapeHtml(p.question)}
+                            </p>
+                        </div>
+                    `).join('');
+                } else {
+                    pendingEl.classList.add('hidden');
+                    pendingEl.innerHTML = '';
+                }
+            }
+
+            if (!streamEl) return;
+
+            const combined = [
+                ...qaConversations,
+                ...starterQaConversations
+            ];
+
+            streamEl.innerHTML = combined.map(item => {
+                const displayName = item.name || 'Anonymous';
+                const initial = escapeHtml(displayName.charAt(0).toUpperCase() || 'A');
+                const qText = item.isLive ? item.question : (item.question[currentLang] || item.question.hinglish);
+                const aText = item.isLive ? item.answer : (item.answer[currentLang] || item.answer.hinglish);
+                const dText = item.isLive ? item.date : (item.date[currentLang] || item.date.hinglish);
+
+                return `
+                    <article class="bg-cream-50/80 rounded-3xl p-5 sm:p-6 border ${item.isLive ? 'border-sage-600/40 ring-1 ring-sage-100' : 'border-cream-200'} shadow-sm space-y-4 fade-in">
+                        <!-- Top Meta Row -->
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wide ${
+                                item.isLive
+                                    ? 'bg-sage-100 text-sage-800'
+                                    : 'bg-cream-200/80 text-espresso-700'
+                            }">
+                                ${item.isLive ? dict.qa_live_badge : dict.qa_starter_badge}
+                            </span>
+                            <span class="text-[11px] font-semibold text-espresso-700">${escapeHtml(dText)}</span>
+                        </div>
+
+                        <!-- Viewer's Question Bubble (Left) -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-2xl bg-terracotta-100 text-terracotta-700 font-bold text-sm flex items-center justify-center shrink-0">
+                                ${initial}
+                            </div>
+                            <div class="bg-white rounded-2xl rounded-tl-sm p-4 border border-cream-200 shadow-xs flex-1 space-y-1">
+                                <div class="text-xs font-extrabold text-espresso-900">${escapeHtml(displayName)}</div>
+                                <p class="text-sm text-espresso-800 leading-relaxed whitespace-pre-line">${escapeHtml(qText)}</p>
+                            </div>
+                        </div>
+
+                        <!-- Victor's Reply Bubble (Right-indented) -->
+                        <div class="flex items-start gap-3 pl-4 sm:pl-10">
+                            <div class="bg-gradient-to-br from-sage-50 to-white rounded-2xl rounded-tr-sm p-4 border border-sage-200 shadow-xs flex-1 space-y-1.5">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs font-extrabold text-sage-800">${dict.qa_owner_reply}</span>
+                                    <span class="w-1.5 h-1.5 rounded-full bg-sage-600"></span>
+                                </div>
+                                <p class="text-sm text-espresso-900 leading-relaxed whitespace-pre-line">${escapeHtml(aText)}</p>
+                            </div>
+                            <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-espresso-900 to-terracotta-600 text-cream-50 font-serif font-extrabold text-sm flex items-center justify-center shrink-0 shadow-xs">
+                                V
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        async function submitQaQuestion(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('qa-name-input');
+            const qInput = document.getElementById('qa-question-input');
+            const btn = document.getElementById('qa-submit-btn');
+            const sentBox = document.getElementById('qa-sent-box');
+
+            const viewerName = (nameInput?.value || '').trim() || 'Anonymous';
+            const viewerQuestion = (qInput?.value || '').trim();
+            if (!viewerQuestion) return;
+
+            const dict = i18n[currentLang];
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = `<span>⏳</span> <span>${dict.qa_sending}</span>`;
+            }
+
+            try {
+                const params = new URLSearchParams();
+                params.append(QA_ENTRY_NAME, viewerName);
+                params.append(QA_ENTRY_QUESTION, viewerQuestion);
+
+                await fetch(QA_FORM_ACTION, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+                    body: params.toString()
+                });
+
+                trackEvent('qa_question_sent', {
+                    is_anonymous: viewerName === 'Anonymous',
+                    language: currentLang
+                });
+
+                const nowLabel = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+                pendingLocalQuestions.unshift({
+                    name: viewerName,
+                    question: viewerQuestion,
+                    date: nowLabel
+                });
+                savePendingQuestions();
+                renderQaSection();
+
+                if (nameInput) nameInput.value = '';
+                if (qInput) qInput.value = '';
+                if (sentBox) sentBox.classList.remove('hidden');
+
+                showToast(dict.qa_toast_sent, 'sage');
+            } catch (err) {
+                console.error('Q&A submit error:', err);
+                showToast('Network issue — please try again in a moment.', 'terracotta');
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = `<span>📩</span> <span>${i18n[currentLang].qa_submit_btn}</span>`;
+                }
+            }
+        }
+
+        /**
+         * Background Auto-Translation for Daily Thoughts Sheet Rows Missing Hindi or English
+         */
+        function getTranslationCache() {
+            try {
+                return JSON.parse(localStorage.getItem('nsl_sheet_tr_cache') || '{}');
+            } catch (e) {
+                return {};
+            }
+        }
+
+        function saveTranslationCache(cache) {
+            try {
+                localStorage.setItem('nsl_sheet_tr_cache', JSON.stringify(cache));
+            } catch (e) {}
+        }
+
+        async function translateTextAPI(text, sourceLang, targetLang) {
+            if (!text || !text.trim()) return '';
+            try {
+                const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(sourceLang)}&tl=${encodeURIComponent(targetLang)}&dt=t&q=${encodeURIComponent(text)}`;
+                const res = await fetch(url);
+                if (res.ok) {
+                    const data = await res.json();
+                    if (Array.isArray(data) && Array.isArray(data[0])) {
+                        const joined = data[0].map(part => part[0] || '').join('').trim();
+                        if (joined) return joined;
+                    }
+                }
+            } catch (e) {}
+            return '';
+        }
+
+        async function autoTranslateMissingSheetPosts() {
+            if (isTranslatingSheet || sheetPosts.length === 0) return;
+            isTranslatingSheet = true;
+            const cache = getTranslationCache();
+            let updatedAny = false;
+
+            try {
+                for (const post of sheetPosts) {
+                    const srcLang = post.primaryLang || 'hinglish';
+                    const srcTitle = post.title[srcLang];
+                    const srcBody = post.body[srcLang];
+                    const cacheKey = `${srcLang}::${srcTitle}::${srcBody}`;
+
+                    if (cache[cacheKey]) {
+                        if (post.missingLangs.en && cache[cacheKey].en) {
+                            post.title.en = cache[cacheKey].en.title || post.title.en;
+                            post.body.en = cache[cacheKey].en.body || post.body.en;
+                            post.missingLangs.en = false;
+                            updatedAny = true;
+                        }
+                        if (post.missingLangs.hi && cache[cacheKey].hi) {
+                            post.title.hi = cache[cacheKey].hi.title || post.title.hi;
+                            post.body.hi = cache[cacheKey].hi.body || post.body.hi;
+                            post.missingLangs.hi = false;
+                            updatedAny = true;
+                        }
+                        continue;
+                    }
+
+                    const entry = {};
+                    if (post.missingLangs.en) {
+                        const [enT, enB] = await Promise.all([
+                            translateTextAPI(srcTitle, 'auto', 'en'),
+                            translateTextAPI(srcBody, 'auto', 'en')
+                        ]);
+                        if (enT || enB) {
+                            post.title.en = enT || post.title.en;
+                            post.body.en = enB || post.body.en;
+                            post.missingLangs.en = false;
+                            entry.en = { title: post.title.en, body: post.body.en };
+                            updatedAny = true;
+                        }
+                    }
+
+                    if (post.missingLangs.hi) {
+                        const hiSrcT = post.title.en || srcTitle;
+                        const hiSrcB = post.body.en || srcBody;
+                        const [hiT, hiB] = await Promise.all([
+                            translateTextAPI(hiSrcT, 'auto', 'hi'),
+                            translateTextAPI(hiSrcB, 'auto', 'hi')
+                        ]);
+                        if (hiT || hiB) {
+                            post.title.hi = hiT || post.title.hi;
+                            post.body.hi = hiB || post.body.hi;
+                            post.missingLangs.hi = false;
+                            entry.hi = { title: post.title.hi, body: post.body.hi };
+                            updatedAny = true;
+                        }
+                    }
+
+                    if (entry.en || entry.hi) {
+                        cache[cacheKey] = entry;
+                    }
+                }
+
+                if (updatedAny) {
+                    saveTranslationCache(cache);
+                    renderDailyThoughts();
+                }
+            } catch (e) {
+                console.warn('Background sheet translate skipped:', e);
+            } finally {
+                isTranslatingSheet = false;
+            }
+        }
+
+        /**
+         * Language Switcher (Hinglish | Hindi | English)
+         */
+        function setLanguage(lang, showNotification = false) {
+            if (!i18n[lang]) return;
+            currentLang = lang;
+            const dict = i18n[lang];
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key] !== undefined) el.textContent = dict[key];
+            });
+
+            document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                const key = el.getAttribute('data-i18n-html');
+                if (dict[key] !== undefined) el.innerHTML = dict[key];
+            });
+
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (dict[key] !== undefined) el.setAttribute('placeholder', dict[key]);
+            });
+
+            ['hinglish', 'hi', 'en'].forEach(code => {
+                const btn = document.getElementById(`lang-btn-${code}`);
+                if (!btn) return;
+                if (code === lang) {
+                    btn.className = 'btn-tactile px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold bg-terracotta-500 text-white shadow-sm transition-all cursor-pointer';
+                } else {
+                    btn.className = 'btn-tactile px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold text-espresso-700 hover:text-espresso-900 transition-all cursor-pointer';
+                }
+            });
+
+            renderDailyInsight();
+            renderCuriosityFilters();
+            renderCuriosityQuestions();
+            renderPillarTabs();
+            renderActivePillar();
+            updateSheetStatusBadge();
+            renderDailyThoughts();
+            updateQaStatusBadge();
+            renderQaSection();
+            renderQuiz();
+            renderBqAreas();
+            renderClarityCardPlaceholder();
+            renderFormInterests();
+            updateLabTabStyles();
+
+            if (showNotification) {
+                showToast(dict.toast_lang, 'sage');
+                trackEvent('language_switch', { language: lang });
+            }
+        }
+
+        /**
+         * Hero Daily Mental Model Card
+         */
+        function renderDailyInsight() {
+            const box = document.getElementById('daily-insight-box');
+            const counter = document.getElementById('daily-insight-counter');
+            if (!box || !counter) return;
+
+            const item = dailyInsights[dailyInsightIndex];
+            box.innerHTML = `
+                <div class="space-y-2.5 fade-in">
+                    <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-sage-700 bg-sage-50 px-2.5 py-1 rounded-lg">
+                        ${item.tag[currentLang]}
+                    </span>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-espresso-900 leading-snug">
+                        "${item.title[currentLang]}"
+                    </h3>
+                    <p class="text-sm text-espresso-700 leading-relaxed">
+                        ${item.body[currentLang]}
+                    </p>
+                </div>
+            `;
+            counter.textContent = `${dailyInsightIndex + 1} / ${dailyInsights.length}`;
+        }
+
+        function nextDailyInsight() {
+            dailyInsightIndex = (dailyInsightIndex + 1) % dailyInsights.length;
+            renderDailyInsight();
+            trackEvent('daily_model_next', { model_index: dailyInsightIndex + 1, language: currentLang });
+        }
+
+        /**
+         * 4 Pillars Rendering & Topic Mini-Guide Modal
+         */
+        function renderPillarTabs() {
+            const tabsEl = document.getElementById('pillar-tabs');
+            if (!tabsEl) return;
+
+            tabsEl.innerHTML = pillarsData.map(p => {
+                const isActive = p.id === activePillarId;
+                return `
+                    <button id="tab-${p.id}" onclick="selectPillar('${p.id}')" class="btn-tactile px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-bold border transition-all flex items-center gap-2 cursor-pointer ${
+                        isActive
+                            ? 'bg-espresso-900 text-cream-50 border-espresso-900 shadow-warm'
+                            : 'bg-white text-espresso-800 border-cream-200 hover:border-terracotta-500/40 hover:bg-cream-100/70'
+                    }">
+                        <span>${p.icon}</span>
+                        <span>${p.shortTitle[currentLang]}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectPillar(pillarId, shouldTrack = true) {
+            activePillarId = pillarId;
+            renderPillarTabs();
+            renderActivePillar();
+            if (shouldTrack) {
+                trackEvent('pillar_select', { pillar_id: pillarId, language: currentLang });
+            }
+        }
+
+        function renderActivePillar() {
+            const pillar = pillarsData.find(p => p.id === activePillarId) || pillarsData[0];
+            const banner = document.getElementById('active-pillar-banner');
+            const grid = document.getElementById('topics-grid');
+            if (!banner || !grid) return;
+
+            const dict = i18n[currentLang];
+
+            banner.innerHTML = `
+                <div class="flex items-start sm:items-center gap-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-terracotta-50 border border-terracotta-100 flex items-center justify-center text-2xl sm:text-3xl shrink-0">
+                        ${pillar.icon}
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-espresso-900">${pillar.title[currentLang]}</h3>
+                        <p class="text-xs sm:text-sm text-espresso-700 mt-0.5">${pillar.desc[currentLang]}</p>
+                    </div>
+                </div>
+                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-full bg-cream-100 text-espresso-800 text-xs font-bold shrink-0">
+                    ${pillar.topics.length} Guides
+                </span>
+            `;
+
+            grid.innerHTML = pillar.topics.map((topic, idx) => `
+                <button id="topic-card-${pillar.id}-${idx}" onclick="openTopicModal('${pillar.id}', ${idx})"
+                    class="card-lift btn-tactile text-left bg-white rounded-3xl p-6 border ${topic.isNew ? 'border-terracotta-500/40 ring-1 ring-terracotta-100' : 'border-cream-200'} shadow-sm hover:shadow-warm-lg flex flex-col justify-between gap-5 cursor-pointer fade-in">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="w-11 h-11 rounded-2xl bg-cream-100 flex items-center justify-center text-2xl">${topic.icon}</span>
+                            ${topic.isNew ? `<span class="px-2.5 py-1 rounded-full bg-terracotta-50 text-terracotta-700 border border-terracotta-100 text-[11px] font-extrabold">${dict.new_badge}</span>` : ''}
+                        </div>
+                        <h4 class="font-serif text-lg sm:text-xl font-bold text-espresso-900 leading-snug">${topic.title[currentLang]}</h4>
+                        <p class="text-sm text-espresso-700 leading-relaxed">${topic.summary[currentLang]}</p>
+                    </div>
+                    <div class="text-xs font-extrabold text-terracotta-600 flex items-center gap-1 pt-2 border-t border-cream-100">
+                        <span>${dict.read_more}</span>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function openTopicModal(pillarId, topicIdx) {
+            const pillar = pillarsData.find(p => p.id === pillarId);
+            if (!pillar || !pillar.topics[topicIdx]) return;
+            const topic = pillar.topics[topicIdx];
+
+            document.getElementById('modal-icon').textContent = topic.icon;
+            document.getElementById('modal-pillar-label').textContent = pillar.shortTitle[currentLang];
+            document.getElementById('modal-title').textContent = topic.title[currentLang];
+            document.getElementById('modal-body').textContent = topic.detail[currentLang];
+            document.getElementById('modal-action').textContent = topic.action[currentLang];
+
+            document.getElementById('topic-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+
+            trackEvent('pillar_guide_open', {
+                pillar_id: pillarId,
+                topic_title: topic.title.en,
+                language: currentLang
+            });
+        }
+
+        function forceCloseModal() {
+            const modal = document.getElementById('topic-modal');
+            if (modal) modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function closeModalOnBackdrop(event) {
+            if (event.target.id === 'topic-modal') {
+                forceCloseModal();
+            }
+        }
+
+        /**
+         * Render Combined Daily Thoughts Feed
+         */
+        function getAllThoughts() {
+            return [...sheetPosts, ...seedThoughts];
+        }
+
+        function toggleLikeThought(thoughtId) {
+            const nowLiked = !likedThoughtIds.has(thoughtId);
+            if (nowLiked) {
+                likedThoughtIds.add(thoughtId);
+            } else {
+                likedThoughtIds.delete(thoughtId);
+            }
+            saveLikes();
+            renderDailyThoughts();
+            trackEvent('thought_like', { thought_id: thoughtId, liked: nowLiked, language: currentLang });
+        }
+
+        function renderDailyThoughts() {
+            const grid = document.getElementById('daily-thoughts-grid');
+            if (!grid) return;
+            const dict = i18n[currentLang];
+            const list = getAllThoughts();
+
+            grid.innerHTML = list.map((item, idx) => {
+                const isLiked = likedThoughtIds.has(item.id);
+                const displayLikes = item.likes + (isLiked ? 1 : 0);
+                const safeTitle = escapeHtml(item.title[currentLang] || item.title.hinglish);
+                const safeBody = escapeHtml(item.body[currentLang] || item.body.hinglish);
+                const safeDate = escapeHtml(item.date[currentLang] || item.date.hinglish);
+                const displayTag = tagLabels[item.tag]?.[currentLang] || item.tag;
+
+                return `
+                    <article class="card-lift bg-white rounded-3xl p-6 border ${item.isFromSheet ? 'border-sage-600/40 ring-1 ring-sage-100' : 'border-cream-200'} shadow-sm hover:shadow-warm-lg flex flex-col justify-between gap-4 fade-in">
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream-100 text-espresso-800 text-xs font-bold">
+                                    <span>${escapeHtml(item.emoji)}</span>
+                                    <span>${escapeHtml(displayTag)}</span>
+                                </span>
+                                <div class="flex items-center gap-1.5">
+                                    ${item.isFromSheet ? `<span class="px-2 py-0.5 rounded-full bg-sage-50 text-sage-800 border border-sage-200 text-[10px] font-extrabold">${dict.feed_live_tag}</span>` : ''}
+                                    <span class="text-[11px] font-semibold text-espresso-700">${safeDate}</span>
+                                </div>
+                            </div>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-espresso-900 leading-snug">${safeTitle}</h3>
+                            <p class="text-sm text-espresso-700 leading-relaxed whitespace-pre-line">${safeBody}</p>
+                        </div>
+
+                        <div class="pt-3 border-t border-cream-100 flex items-center justify-between">
+                            <button id="like-btn-${idx}" onclick="toggleLikeThought('${escapeHtml(item.id)}')"
+                                class="btn-tactile inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
+                                    isLiked
+                                        ? 'bg-terracotta-50 text-terracotta-700 border-terracotta-500/40'
+                                        : 'bg-cream-50 text-espresso-800 border-cream-200 hover:bg-cream-100'
+                                }">
+                                <span>${isLiked ? '❤️' : '🤍'}</span>
+                                <span>${dict.feed_like}</span>
+                                <span class="px-1.5 py-0.5 rounded-md bg-white text-[11px] font-extrabold text-espresso-900">${displayLikes}</span>
+                            </button>
+                            <span class="text-[11px] font-bold text-sage-700">— ${OWNER_NAME}</span>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Interactive Reflection Lab (Quiz + Burning Question Clarity Card)
+         */
+        function switchLabTab(tabName) {
+            activeLabTab = tabName;
+            document.getElementById('lab-panel-compass').classList.toggle('hidden', tabName !== 'compass');
+            document.getElementById('lab-panel-bq').classList.toggle('hidden', tabName !== 'bq');
+            updateLabTabStyles();
+            trackEvent('lab_tab_switch', { tab_name: tabName, language: currentLang });
+        }
+
+        function updateLabTabStyles() {
+            const t1 = document.getElementById('lab-tab-compass');
+            const t2 = document.getElementById('lab-tab-bq');
+            if (!t1 || !t2) return;
+
+            const activeCls = 'btn-tactile px-5 py-3 rounded-2xl font-bold text-sm bg-espresso-900 text-cream-50 border border-espresso-900 shadow-warm transition-all cursor-pointer';
+            const idleCls = 'btn-tactile px-5 py-3 rounded-2xl font-bold text-sm bg-white text-espresso-800 border border-cream-200 hover:bg-cream-100 transition-all cursor-pointer';
+
+            t1.className = activeLabTab === 'compass' ? activeCls : idleCls;
+            t2.className = activeLabTab === 'bq' ? activeCls : idleCls;
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-questions');
+            if (!container) return;
+
+            container.innerHTML = quizData.map((item, qIdx) => `
+                <div class="bg-cream-50/70 rounded-2xl p-5 border border-cream-200 space-y-3">
+                    <p class="font-bold text-sm sm:text-base text-espresso-900">${item.q[currentLang]}</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        ${item.options.map((opt, oIdx) => {
+                            const selected = quizAnswers[qIdx] === oIdx;
+                            return `
+                                <button onclick="selectQuizAnswer(${qIdx}, ${oIdx})" class="btn-tactile text-left p-3.5 rounded-xl border text-xs sm:text-sm font-medium transition-all cursor-pointer ${
+                                    selected
+                                        ? 'bg-sage-50 border-sage-600 text-espresso-900 ring-2 ring-sage-600/20 font-semibold'
+                                        : 'bg-white border-cream-200 text-espresso-700 hover:bg-cream-100'
+                                }">
+                                    ${opt.text[currentLang]}
+                                </button>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function selectQuizAnswer(qIdx, oIdx) {
+            quizAnswers[qIdx] = oIdx;
+            renderQuiz();
+        }
+
+        function evaluateQuiz() {
+            if (Object.keys(quizAnswers).length < quizData.length) {
+                showToast(i18n[currentLang].toast_quiz_warn, 'terracotta');
+                return;
+            }
+
+            let total = 0;
+            quizData.forEach((item, idx) => {
+                total += item.options[quizAnswers[idx]].score;
+            });
+
+            trackEvent('quiz_complete', { score: total, language: currentLang });
+
+            const resultBox = document.getElementById('quiz-result');
+            let title, desc;
+
+            if (total >= 10) {
+                title = {
+                    hinglish: '🌟 Strong Rational & Family-First Mindset!',
+                    hi: '🌟 मजबूत तार्किक और पारिवारिक दृष्टिकोण!',
+                    en: '🌟 Strong Rational & Family-First Mindset!'
+                }[currentLang];
+                desc = {
+                    hinglish: 'Aap systems (Atomic Habits), shant political dialogue, aur Status Game se door rehne ki ahmiyat achhe se samajhte hain. Aap community mein doosron ko bhi inspire kar sakte hain!',
+                    hi: 'आप सही आदतों, शांत संवाद और दिखावे से दूर रहने का महत्व समझते हैं। आप अपने परिवार और दोस्तों के लिए बेहतरीन उदाहरण बन सकते हैं!',
+                    en: 'You already lean toward smart systems, calm civic dialogue, and long-term freedom. You would be a wonderful voice in the Baithak!'
+                }[currentLang];
+            } else {
+                title = {
+                    hinglish: '🌱 Curious Learner — Sahi Raaste Par Hain!',
+                    hi: '🌱 जिज्ञासु सीखने वाले — सही दिशा में!',
+                    en: '🌱 Curious Learner — Great Starting Point!'
+                }[currentLang];
+                desc = {
+                    hinglish: 'Hum sab kahin na kahin willpower ya emotional habits mein fas jaate hain. Upar diye gaye Pillar 2 ke Atomic Habits aur Family Health mini-guides aaj hi try karein!',
+                    hi: 'हम सब कभी न कभी आदतों और भावनाओं में उलझ जाते हैं। ऊपर दिए गए स्तंभ 2 के मिनी-गाइड्स आज ही आज़माएँ — छोटे कदम बड़ा बदलाव लाते हैं!',
+                    en: 'Everyone slips into emotional habits or willpower traps sometimes. Explore Pillar 2’s Atomic Habits and Family Health mini-guides above to level up steadily.'
+                }[currentLang];
+            }
+
+            resultBox.innerHTML = `
+                <div class="space-y-2">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-sage-700">Score: ${total} / 12</div>
+                    <h4 class="font-serif text-xl font-bold text-espresso-900">${title}</h4>
+                    <p class="text-sm text-espresso-700 leading-relaxed">${desc}</p>
+                </div>
+            `;
+            resultBox.classList.remove('hidden');
+            resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function resetQuiz() {
+            quizAnswers = {};
+            const box = document.getElementById('quiz-result');
+            if (box) box.classList.add('hidden');
+            renderQuiz();
+        }
+
+        /**
+         * Burning Question Clarity Card Builder
+         */
+        function renderBqAreas() {
+            const container = document.getElementById('bq-areas');
+            if (!container) return;
+
+            container.innerHTML = bqAreasData.map((area, idx) => `
+                <button type="button" onclick="selectBqArea(${idx})" class="btn-tactile px-3.5 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
+                    selectedBqArea === idx
+                        ? 'bg-terracotta-500 text-white border-terracotta-600 shadow-sm'
+                        : 'bg-cream-50 text-espresso-800 border-cream-300 hover:bg-cream-100'
+                }">
+                    ${area[currentLang]}
+                </button>
+            `).join('');
+        }
+
+        function selectBqArea(idx) {
+            selectedBqArea = idx;
+            renderBqAreas();
+        }
+
+        function renderClarityCardPlaceholder() {
+            const output = document.getElementById('clarity-card-output');
+            if (!output) return;
+            const areaLabel = bqAreasData[selectedBqArea][currentLang];
+            const qVal = (document.getElementById('bq-input-q')?.value || '').trim();
+            const stepVal = (document.getElementById('bq-input-step')?.value || '').trim();
+
+            const defaultQ = {
+                hinglish: 'Main apni daily habits aur family health ko bina stress ke behtar kaise banaun?',
+                hi: 'मैं अपनी दैनिक आदतों और परिवार के स्वास्थ्य को सहजता से बेहतर कैसे बनाऊँ?',
+                en: 'How can I build calmer daily habits and support my family’s health consistently?'
+            }[currentLang];
+
+            const defaultStep = {
+                hinglish: 'Aaj dinner ke baad 15-min phone-free family walk.',
+                hi: 'आज रात के खाने के बाद 15 मिनट बिना फोन के परिवार संग टहलना।',
+                en: 'A 15-minute phone-free walk with family after dinner tonight.'
+            }[currentLang];
+
+            output.innerHTML = `
+                <div class="flex items-center justify-between text-xs">
+                    <span class="px-3 py-1 rounded-full bg-marigold-400/20 text-marigold-100 font-bold">${escapeHtml(areaLabel)}</span>
+                    <span class="text-cream-300 font-semibold">nonsamajik.in</span>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="text-[11px] uppercase tracking-wider text-marigold-400 font-bold">Burning Question</div>
+                    <p id="clarity-card-q" class="font-serif text-lg sm:text-xl font-bold text-white leading-snug">"${escapeHtml(qVal || defaultQ)}"</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white/10 border border-white/10 space-y-1">
+                    <div class="text-[11px] uppercase tracking-wider text-sage-200 font-bold">2-Minute Action Step</div>
+                    <p id="clarity-card-step" class="text-sm text-cream-100">${escapeHtml(stepVal || defaultStep)}</p>
+                </div>
+                <button onclick="copyClarityCard()" class="btn-tactile w-full py-2.5 rounded-xl bg-marigold-400 hover:bg-marigold-500 text-espresso-900 font-bold text-xs cursor-pointer">
+                    ${i18n[currentLang].bq_copy}
+                </button>
+            `;
+        }
+
+        function generateClarityCard() {
+            renderClarityCardPlaceholder();
+            trackEvent('clarity_card_create', { area_index: selectedBqArea, language: currentLang });
+            showToast('✨ Clarity Card ready!', 'sage');
+        }
+
+        function copyClarityCard() {
+            const qText = document.getElementById('clarity-card-q')?.textContent || '';
+            const stepText = document.getElementById('clarity-card-step')?.textContent || '';
+            const fullText = `☕ NonSamajikLaunde (nonsamajik.in) Clarity Card\nBurning Question: ${qText}\n2-Minute Step: ${stepText}`;
+
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = fullText;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                trackEvent('clarity_card_copy', { language: currentLang });
+                showToast(i18n[currentLang].toast_copied, 'sage');
+            } catch (err) {
+                console.error('Copy failed:', err);
+            }
+        }
+
+        /**
+         * Community Baithak Form Logic
+         */
+        function renderFormInterests() {
+            const container = document.getElementById('form-interests');
+            if (!container) return;
+
+            container.innerHTML = interestOptions.map((item, idx) => {
+                const active = selectedInterests.has(idx);
+                return `
+                    <button type="button" onclick="toggleInterest(${idx})" class="btn-tactile px-3.5 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
+                        active
+                            ? 'bg-sage-700 text-white border-sage-700 shadow-sm'
+                            : 'bg-cream-50 text-espresso-800 border-cream-300 hover:bg-cream-100'
+                    }">
+                        ${item[currentLang]}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function toggleInterest(idx) {
+            if (selectedInterests.has(idx)) {
+                selectedInterests.delete(idx);
+            } else {
+                selectedInterests.add(idx);
+            }
+            renderFormInterests();
+        }
+
+        function submitCommunityForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('comm-name').value.trim();
+            if (!name) return;
+
+            trackEvent('baithak_join_submit', { interests_count: selectedInterests.size, language: currentLang });
+
+            const descEl = document.getElementById('comm-done-desc');
+            const messages = {
+                hinglish: `Namaste ${name}! Aapka welcome hai. Victor aur NonSamajikLaunde community jald hi aapko agle Baithak session aur weekly notes ka invite bhejenge.`,
+                hi: `नमस्ते ${name}! आपका स्वागत है। Victor और NonSamajikLaunde समुदाय जल्द ही आपको अगले बैठक सत्र और साप्ताहिक नोट्स का निमंत्रण भेजेंगे।`,
+                en: `Welcome ${name}! Victor and the NonSamajikLaunde community have saved your interest and will invite you to the next Baithak soon.`
+            };
+            descEl.textContent = messages[currentLang];
+
+            document.getElementById('community-form').classList.add('hidden');
+            document.getElementById('comm-success').classList.remove('hidden');
+            showToast(i18n[currentLang].toast_joined, 'sage');
+        }
+
+        function resetCommunityForm() {
+            document.getElementById('community-form').reset();
+            document.getElementById('community-form').classList.remove('hidden');
+            document.getElementById('comm-success').classList.add('hidden');
+        }
+
+        /**
+         * Global Tactile Click Ripple Effect
+         */
+        function initClickRipple() {
+            document.addEventListener('click', function (e) {
+                const target = e.target.closest('.btn-tactile');
+                if (!target) return;
+
+                const rect = target.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = (e.clientX ? e.clientX - rect.left : rect.width / 2) - size / 2;
+                const y = (e.clientY ? e.clientY - rect.top : rect.height / 2) - size / 2;
+
+                const ripple = document.createElement('span');
+                const isLightBtn = target.classList.contains('bg-white') || target.classList.contains('bg-cream-50') || target.classList.contains('bg-terracotta-50');
+                ripple.className = isLightBtn ? 'click-ripple click-ripple-warm' : 'click-ripple';
+                ripple.style.width = ripple.style.height = `${size}px`;
+                ripple.style.left = `${x}px`;
+                ripple.style.top = `${y}px`;
+
+                target.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 620);
+            });
+        }
+
+        /**
+         * Interactive Guided Click Simulation (Virtual Pointer Demo)
+         */
+        function waitSim(ms, token) {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    if (token !== simCancelToken || !isSimRunning) {
+                        reject(new Error('SIM_STOPPED'));
+                    } else {
+                        resolve();
+                    }
+                }, ms);
+            });
+        }
+
+        async function moveCursorAndClick(element, statusMsg, token) {
+            if (!element || token !== simCancelToken) return;
+
+            const bannerText = document.getElementById('sim-banner-text');
+            if (bannerText && statusMsg) bannerText.textContent = statusMsg;
+
+            element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            await waitSim(520, token);
+
+            const rect = element.getBoundingClientRect();
+            const targetX = Math.min(Math.max(rect.left + rect.width / 2, 24), window.innerWidth - 36);
+            const targetY = Math.min(Math.max(rect.top + rect.height / 2, 24), window.innerHeight - 36);
+
+            const cursor = document.getElementById('sim-cursor');
+            const ring = document.getElementById('sim-click-ring');
+            cursor.style.left = `${targetX}px`;
+            cursor.style.top = `${targetY}px`;
+
+            await waitSim(780, token);
+
+            ring.classList.remove('pulse');
+            void ring.offsetWidth;
+            ring.classList.add('pulse');
+            element.classList.add('sim-pressed');
+
+            await waitSim(160, token);
+            element.classList.remove('sim-pressed');
+            element.click();
+        }
+
+        async function runClickSimulation() {
+            if (isSimRunning) {
+                stopClickSimulation();
+                return;
+            }
+
+            trackEvent('click_demo_start', { language: currentLang });
+
+            isSimRunning = true;
+            const token = ++simCancelToken;
+            const dict = i18n[currentLang];
+
+            const cursor = document.getElementById('sim-cursor');
+            const banner = document.getElementById('sim-banner');
+            cursor.classList.remove('hidden');
+            banner.classList.remove('hidden');
+            cursor.style.left = `${window.innerWidth / 2}px`;
+            cursor.style.top = `${window.innerHeight / 2}px`;
+            setTimeout(() => cursor.classList.remove('opacity-0'), 30);
+
+            try {
+                await moveCursorAndClick(document.getElementById('lang-btn-hi'), dict.sim_step1, token);
+                await waitSim(1200, token);
+
+                await moveCursorAndClick(document.getElementById('lang-btn-hinglish'), i18n[currentLang].sim_step2, token);
+                await waitSim(850, token);
+
+                if (activePillarId !== 'pillar2') selectPillar('pillar2', false);
+                await moveCursorAndClick(document.getElementById('topic-card-pillar2-0'), i18n[currentLang].sim_step3, token);
+                await waitSim(1850, token);
+
+                forceCloseModal();
+                await waitSim(450, token);
+
+                await moveCursorAndClick(document.getElementById('like-btn-0'), i18n[currentLang].sim_step4, token);
+                await waitSim(1000, token);
+
+                showToast(i18n[currentLang].sim_done, 'sage');
+            } catch (err) {
+                if (err.message !== 'SIM_STOPPED') console.error(err);
+            } finally {
+                if (token === simCancelToken) {
+                    stopClickSimulation();
+                }
+            }
+        }
+
+        function stopClickSimulation() {
+            isSimRunning = false;
+            simCancelToken++;
+            const cursor = document.getElementById('sim-cursor');
+            const banner = document.getElementById('sim-banner');
+            if (cursor) {
+                cursor.classList.add('opacity-0');
+                setTimeout(() => cursor.classList.add('hidden'), 260);
+            }
+            if (banner) banner.classList.add('hidden');
+        }
+
+        /**
+         * Keyboard Escape key support
+         */
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                forceCloseModal();
+                if (isSimRunning) stopClickSimulation();
+            }
+        });
+
+        /**
+         * Safe Initialization
+         */
+        function initApp() {
+            if (hasInitialized) return;
+            hasInitialized = true;
+            try {
+                loadSavedLikes();
+                loadPendingQuestions();
+                initClickRipple();
+                setLanguage('hinglish', false);
+                fetchGoogleSheetThoughts(false);
+                fetchQaConversations(false);
+            } catch (error) {
+                console.error('Initialization error:', error);
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', initApp);
+        window.onload = initApp;
+    </script>
+</body>
+</html>
